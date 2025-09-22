@@ -1,0 +1,1057 @@
+dr_id,Name,Specialisation,triage_symptoms,gender
+DR0001,Dr. Pavan Chandra,Allergy and Immunology,Drug allergies; Allergic conjunctivitis; Hives; Allergic rhinitis; Immunodeficiency; Asthma,Male
+DR0002,Dr. Aryan Sharma,Allergy and Immunology,Food allergies; Immunodeficiency; Contact dermatitis,Male
+DR0003,Dr. Diya Krishna,Allergy and Immunology,Latex allergy; Environmental allergies; Eczema; Allergic rhinitis; Hives,Female
+DR0004,Dr. Anika Jain,Allergy and Immunology,Anaphylaxis; Allergic conjunctivitis; Insect sting allergies; Food allergies; Drug allergies,Female
+DR0005,Dr. Anita Ghosh,Allergy and Immunology,Allergic conjunctivitis; Insect sting allergies; Environmental allergies; Drug allergies,Female
+DR0006,Dr. Ishaan Patel,Allergy and Immunology,Food allergies; Allergic conjunctivitis; Allergic rhinitis; Environmental allergies,Female
+DR0007,Dr. Ganesh Singh,Allergy and Immunology,Latex allergy; Eczema; Anaphylaxis; Hives; Drug allergies; Autoimmune disorders; Food allergies,Female
+DR0008,Dr. Arjun Mehra,Cardiology,Heart attack symptoms;Chest pain;Irregular heartbeat,Male
+DR0009,Dr. Jagdish Patil,Cardiology,Heart attack symptoms;Chest pain;Irregular heartbeat,Male
+DR0010,Dr. pooja Patil,Allergy and Immunology,Eczema; Immunodeficiency; Insect sting allergies; Asthma; Food allergies; Drug allergies; Latex allergy,Female
+DR0011,Dr. Pari Mukherjee,Allergy and Immunology,Eczema; Immunodeficiency; Insect sting allergies; Asthma; Food allergies; Drug allergies; Latex allergy,Female
+DR0012,Dr. Vedant Bose,Allergy and Immunology,Immunodeficiency; Insect sting allergies; Drug allergies; Food allergies; Anaphylaxis; Hives; Allergic conjunctivitis,Female
+DR0013,Dr. Aditya Mukherjee,Allergy and Immunology,Environmental allergies; Immunodeficiency; Food allergies; Eczema; Drug allergies,Male
+DR0014,Dr. Aadhya Malhotra,Allergy and Immunology,Latex allergy; Food allergies; Allergic rhinitis; Contact dermatitis; Eczema; Autoimmune disorders,Male
+DR0015,Dr. Prisha Roy,Allergy and Immunology,Hives; Allergic conjunctivitis; Autoimmune disorders; Allergic rhinitis; Latex allergy; Environmental allergies,Female
+DR0016,Dr. Geeta Kumar,Allergy and Immunology,Latex allergy; Contact dermatitis; Eczema; Hives; Autoimmune disorders; Allergic conjunctivitis,Male
+DR0017,Dr. Ravi Ghosh,Allergy and Immunology,Autoimmune disorders; Asthma; Latex allergy,Female
+DR0018,Dr. Ayaan Pillai,Allergy and Immunology,Contact dermatitis; Environmental allergies; Allergic rhinitis; Autoimmune disorders; Immunodeficiency; Latex allergy,Female
+DR0019,Dr. Ravi Bose,Allergy and Immunology,Environmental allergies; Drug allergies; Autoimmune disorders,Female
+DR0020,Dr. Rudra Kapoor,Allergy and Immunology,Allergic rhinitis; Food allergies; Contact dermatitis; Eczema,Female
+DR0021,Dr. Ajit Grewal,Allergy and Immunology,Food allergies; Allergic rhinitis; Latex allergy; Contact dermatitis; Immunodeficiency,Female
+DR0022,Dr. Naresh Malhotra,Allergy and Immunology,Food allergies; Allergic rhinitis; Autoimmune disorders,Male
+DR0023,Dr. Lalita Reddy,Allergy and Immunology,Anaphylaxis; Immunodeficiency; Asthma; Environmental allergies; Eczema; Contact dermatitis,Female
+DR0024,Dr. Rudra Menon,Allergy and Immunology,Anaphylaxis; Drug allergies; Autoimmune disorders; Immunodeficiency; Allergic conjunctivitis; Asthma; Contact dermatitis,Female
+DR0025,Dr. Kiara Modi,Allergy and Immunology,Hives; Environmental allergies; Anaphylaxis; Food allergies,Female
+DR0026,Dr. Amit Kapoor,Allergy and Immunology,Drug allergies; Environmental allergies; Allergic conjunctivitis; Asthma; Eczema; Latex allergy,Male
+DR0027,Dr. Sumit Bindra,Allergy and Immunology,Environmental allergies; Hives; Autoimmune disorders; Latex allergy; Immunodeficiency; Allergic rhinitis; Insect sting allergies,Female
+DR0028,Dr. Kiara Iyer,Allergy and Immunology,Contact dermatitis; Eczema; Autoimmune disorders; Asthma; Insect sting allergies; Allergic conjunctivitis; Food allergies,Female
+DR0029,Dr. Ritesh Ghosh,Allergy and Immunology,Latex allergy; Contact dermatitis; Immunodeficiency; Anaphylaxis,Female
+DR0030,Dr. Krishna Sandhu,Allergy and Immunology,Hives; Asthma; Immunodeficiency; Contact dermatitis,Male
+DR0031,Dr. Savita Chopra,Allergy and Immunology,Food allergies; Environmental allergies; Hives; Anaphylaxis; Latex allergy; Asthma; Eczema,Male
+DR0032,Dr. Shreya Bhatia,Allergy and Immunology,Insect sting allergies; Contact dermatitis; Latex allergy,Female
+DR0033,Dr. Ayaan Chopra,Anesthesiology,Critical care pain; Chronic pain; Post-operative pain; Regional anesthesia complications; Pre-operative assessment,Male
+DR0034,Dr. Aadya Grewal,Anesthesiology,Pre-operative assessment; General anesthesia complications; Post-operative pain; Pain management; Sedation monitoring; Neuropathic pain,Male
+DR0035,Dr. Chetan Chandra,Anesthesiology,Procedural sedation; Chronic pain; Pain management; Regional anesthesia complications; Critical care pain; Neuropathic pain; Acute pain,Male
+DR0036,Dr. Mahesh Chopra,Anesthesiology,Procedural sedation; Acute pain; Neuropathic pain,Male
+DR0037,Dr. Pavan Patel,Anesthesiology,Pre-operative assessment; Post-operative pain; Acute pain; Neuropathic pain; Regional anesthesia complications; Pain management,Female
+DR0038,Dr. Aadya Panicker,Anesthesiology,Neuropathic pain; Critical care pain; Acute pain; Chronic pain,Female
+DR0039,Dr. Shaurya Agarwal,Anesthesiology,Regional anesthesia complications; Chronic pain; Neuropathic pain; Cancer pain,Female
+DR0040,Dr. Rahul Kaur,Anesthesiology,Cancer pain; Neuropathic pain; Critical care pain,Female
+DR0041,Dr. Savita Das,Anesthesiology,Neuropathic pain; Acute pain; Procedural sedation,Male
+DR0042,Dr. Sunita Panicker,Anesthesiology,Regional anesthesia complications; Pre-operative assessment; General anesthesia complications; Post-operative pain; Procedural sedation; Pain management,Female
+DR0043,Dr. Ananya Gupta,Anesthesiology,Post-operative pain; Acute pain; Procedural sedation; Critical care pain; Cancer pain; Chronic pain,Male
+DR0044,Dr. Pari Kohli,Anesthesiology,Chronic pain; Neuropathic pain; Acute pain; Pain management; Regional anesthesia complications; Procedural sedation,Female
+DR0045,Dr. Aditya Banerjee,Anesthesiology,Neuropathic pain; Cancer pain; Sedation monitoring; Acute pain; Pain management,Female
+DR0046,Dr. Savita Mittal,Anesthesiology,Critical care pain; Pre-operative assessment; Procedural sedation; Acute pain; Chronic pain; General anesthesia complications; Neuropathic pain,Female
+DR0047,Dr. Dinesh Sandhu,Anesthesiology,Pre-operative assessment; Critical care pain; Procedural sedation; Post-operative pain; General anesthesia complications; Regional anesthesia complications,Female
+DR0048,Dr. Ritesh Kapoor,Anesthesiology,Pre-operative assessment; General anesthesia complications; Critical care pain; Regional anesthesia complications; Cancer pain; Sedation monitoring,Male
+DR0049,Dr. Savita Grewal,Anesthesiology,Cancer pain; Neuropathic pain; General anesthesia complications; Critical care pain; Sedation monitoring; Acute pain,Female
+DR0050,Dr. Prakash Bajwa,Anesthesiology,Post-operative pain; Chronic pain; Cancer pain; General anesthesia complications; Neuropathic pain; Acute pain,Male
+DR0051,Dr. Vedant Shah,Anesthesiology,Sedation monitoring; Chronic pain; Post-operative pain; Pre-operative assessment; Neuropathic pain; Procedural sedation; Critical care pain,Female
+DR0052,Dr. Shreya Jain,Anesthesiology,Critical care pain; Cancer pain; Regional anesthesia complications; General anesthesia complications; Neuropathic pain; Pre-operative assessment,Male
+DR0053,Dr. Kiara Gandhi,Anesthesiology,Sedation monitoring; Cancer pain; Pain management; Chronic pain; General anesthesia complications; Pre-operative assessment,Female
+DR0054,Dr. Mamta Gill,Anesthesiology,Pre-operative assessment; Neuropathic pain; Regional anesthesia complications; Chronic pain; Critical care pain; Post-operative pain; General anesthesia complications,Male
+DR0055,Dr. Rohit Mann,Anesthesiology,Pre-operative assessment; Sedation monitoring; Acute pain; Procedural sedation; Critical care pain; General anesthesia complications; Cancer pain,Male
+DR0056,Dr. Tara Krishna,Anesthesiology,General anesthesia complications; Neuropathic pain; Acute pain; Regional anesthesia complications,Female
+DR0057,Dr. Aarav Roy,Anesthesiology,Pre-operative assessment; Chronic pain; Critical care pain; Sedation monitoring; Regional anesthesia complications; Procedural sedation,Female
+DR0058,Dr. Ira Pillai,Anesthesiology,Post-operative pain; Critical care pain; Cancer pain; Pre-operative assessment,Female
+DR0059,Dr. Rahul Prasad,Anesthesiology,Pain management; Sedation monitoring; General anesthesia complications; Cancer pain; Acute pain,Male
+DR0060,Dr. Ajit Iyer,Anesthesiology,Neuropathic pain; Acute pain; Pain management; Sedation monitoring; Pre-operative assessment; Post-operative pain; Regional anesthesia complications,Male
+DR0061,Dr. Ajit Pillai,Anesthesiology,Sedation monitoring; Procedural sedation; Regional anesthesia complications; Neuropathic pain; Cancer pain; Post-operative pain; Chronic pain,Female
+DR0062,Dr. Chetan Mukherjee,Anesthesiology,Acute pain; Chronic pain; Regional anesthesia complications; Post-operative pain; Critical care pain; Pre-operative assessment,Female
+DR0063,Dr. Pranav Singh,Anesthesiology,Regional anesthesia complications; Neuropathic pain; Procedural sedation; Sedation monitoring; Acute pain; General anesthesia complications,Male
+DR0064,Dr. Kavita Menon,Anesthesiology,Sedation monitoring; Procedural sedation; Regional anesthesia complications; Critical care pain; General anesthesia complications,Male
+DR0065,Dr. Ramesh Kaur,Cardiology,Heart attack symptoms; Leg swelling; Heart murmur; Irregular heartbeat,Male
+DR0066,Dr. Kabir Chopra,Cardiology,Dizziness; Leg swelling; Cardiomyopathy,Female
+DR0067,Dr. Kavi Dutta,Cardiology,Irregular heartbeat; Heart murmur; Syncope; Leg swelling; Shortness of breath; Heart attack symptoms; Heart failure,Male
+DR0068,Dr. Sai Mukherjee,Cardiology,Heart palpitations; Syncope; Cardiomyopathy,Female
+DR0069,Dr. Anika Nambiar,Cardiology,Fatigue; Irregular heartbeat; Heart failure; Heart murmur; Chest pain,Male
+DR0070,Dr. Vedant Roy,Cardiology,Angina; Fatigue; Shortness of breath; Heart attack symptoms,Female
+DR0071,Dr. Saanvi Ghosh,Cardiology,Dizziness; Chest pain; Fatigue,Female
+DR0072,Dr. Ajit Menon,Cardiology,Heart attack symptoms; Shortness of breath; High blood pressure; Heart failure; Angina,Male
+DR0073,Dr. Rita Roy,Cardiology,Syncope; Heart murmur; Cardiomyopathy,Female
+DR0074,Dr. Kavita Iyer,Cardiology,Angina; Irregular heartbeat; Chest pain; Heart murmur,Female
+DR0075,Dr. Lalita Dhillon,Cardiology,High blood pressure; Chest pain; Heart failure,Male
+DR0076,Dr. Deepak Gandhi,Cardiology,Dizziness; Heart palpitations; Leg swelling; Heart murmur; Heart failure; High blood pressure,Female
+DR0077,Dr. Diya Dutta,Cardiology,Syncope; Angina; Irregular heartbeat; Heart attack symptoms; Leg swelling; High blood pressure,Female
+DR0078,Dr. Prakash Roy,Cardiology,Heart attack symptoms; Cardiomyopathy; Syncope,Male
+DR0079,Dr. Atharv Kurup,Cardiology,Irregular heartbeat; Cardiomyopathy; Leg swelling; Syncope,Male
+DR0080,Dr. Tara Das,Cardiology,Angina; Fatigue; Dizziness; Leg swelling; Heart palpitations,Female
+DR0081,Dr. Lalita Ghosh,Cardiology,Heart murmur; Shortness of breath; Syncope; Heart failure; High blood pressure; Irregular heartbeat; Heart palpitations,Male
+DR0082,Dr. Riya Bose,Cardiology,Heart palpitations; Heart attack symptoms; Fatigue; High blood pressure; Heart failure; Cardiomyopathy,Female
+DR0083,Dr. Sai Malhotra,Cardiology,Dizziness; Heart palpitations; Heart failure; High blood pressure; Cardiomyopathy,Female
+DR0084,Dr. Rudra Saha,Cardiology,Heart palpitations; Irregular heartbeat; Syncope; Shortness of breath; Cardiomyopathy,Male
+DR0085,Dr. Mamta Menon,Cardiology,Chest pain; Heart murmur; Fatigue; Syncope,Female
+DR0086,Dr. Atharv Nambiar,Cardiology,Heart failure; Irregular heartbeat; Leg swelling; Heart attack symptoms,Male
+DR0087,Dr. Rohit Malhotra,Cardiology,Heart murmur; Syncope; High blood pressure; Heart attack symptoms; Shortness of breath,Male
+DR0088,Dr. Ravi Varma,Cardiology,Heart palpitations; Heart failure; Cardiomyopathy,Female
+DR0089,Dr. Priya Grewal,Cardiology,High blood pressure; Irregular heartbeat; Heart palpitations; Fatigue; Heart attack symptoms; Dizziness; Chest pain,Female
+DR0090,Dr. Aarav Patel,Cardiology,Chest pain; Heart murmur; Cardiomyopathy; Heart failure; Shortness of breath,Male
+DR0091,Dr. Kavita Reddy,Cardiology,Shortness of breath; Irregular heartbeat; Heart failure; Chest pain,Female
+DR0092,Dr. Shreya Shah,Cardiology,Fatigue; Heart attack symptoms; Syncope,Male
+DR0093,Dr. Aarav Mehta,Cardiology,Shortness of breath; Cardiomyopathy; Irregular heartbeat; Heart palpitations,Female
+DR0094,Dr. Chetan Kohli,Cardiology,Dizziness; Irregular heartbeat; Shortness of breath; Heart palpitations,Female
+DR0095,Dr. Prisha Sen,Cardiology,Shortness of breath; Irregular heartbeat; Heart palpitations; Heart failure; Heart murmur; Cardiomyopathy,Female
+DR0096,Dr. Avni Singhal,Cardiology,Fatigue; Dizziness; Irregular heartbeat,Female
+DR0097,Dr. Pari Iyer,Cardiothoracic Surgery,Aortic aneurysm; Lung tumors; Mediastinal masses; Shortness of breath; Pleural effusion; Heart valve disease; Chest pain,Male
+DR0098,Dr. Suresh Pillai,Cardiothoracic Surgery,Aortic aneurysm; Coronary artery disease; Pneumothorax; Pericardial disease; Shortness of breath,Female
+DR0099,Dr. Deepak Modi,Cardiothoracic Surgery,Lung tumors; Shortness of breath; Congenital heart defects; Coronary artery disease,Female
+DR0100,Dr. Deepak Prasad,Cardiothoracic Surgery,Shortness of breath; Lung tumors; Coronary artery disease; Chest trauma; Mediastinal masses; Heart valve disease,Male
+DR0101,Dr. Amit Chandra,Cardiothoracic Surgery,Shortness of breath; Lung tumors; Chest trauma; Congenital heart defects; Heart valve disease,Female
+DR0102,Dr. Shreya Dutta,Cardiothoracic Surgery,Mediastinal masses; Coronary artery disease; Pericardial disease,Male
+DR0103,Dr. Ravi Das,Cardiothoracic Surgery,Pericardial disease; Aortic aneurysm; Congenital heart defects,Female
+DR0104,Dr. Amit Goel,Cardiothoracic Surgery,Chest pain; Pericardial disease; Shortness of breath; Aortic aneurysm; Mediastinal masses,Female
+DR0105,Dr. Prakash Kaur,Cardiothoracic Surgery,Heart valve disease; Chest pain; Congenital heart defects; Aortic aneurysm; Chest trauma; Pleural effusion,Male
+DR0106,Dr. Rohit Roy,Cardiothoracic Surgery,Pleural effusion; Chest pain; Lung tumors; Pericardial disease; Chest trauma; Aortic aneurysm; Shortness of breath,Male
+DR0107,Dr. Reyansh Dutta,Cardiothoracic Surgery,Pleural effusion; Chest trauma; Mediastinal masses; Pneumothorax,Female
+DR0108,Dr. Pranav Agarwal,Cardiothoracic Surgery,Heart valve disease; Coronary artery disease; Shortness of breath,Female
+DR0109,Dr. Anil Modi,Cardiothoracic Surgery,Chest trauma; Shortness of breath; Pleural effusion; Chest pain; Pericardial disease; Aortic aneurysm; Lung tumors,Male
+DR0110,Dr. Lalit Jain,Cardiothoracic Surgery,Pleural effusion; Coronary artery disease; Mediastinal masses; Shortness of breath; Pericardial disease,Male
+DR0111,Dr. Manoj Kohli,Cardiothoracic Surgery,Shortness of breath; Heart valve disease; Chest pain; Aortic aneurysm; Chest trauma; Coronary artery disease; Congenital heart defects,Female
+DR0112,Dr. Krishna Bansal,Cardiothoracic Surgery,Aortic aneurysm; Heart valve disease; Congenital heart defects,Male
+DR0113,Dr. Aditya Gupta,Cardiothoracic Surgery,Shortness of breath; Coronary artery disease; Heart valve disease; Pneumothorax; Chest pain; Pericardial disease; Chest trauma,Female
+DR0114,Dr. Chetan Jain,Cardiothoracic Surgery,Pleural effusion; Chest pain; Shortness of breath; Heart valve disease; Pericardial disease; Chest trauma,Male
+DR0115,Dr. Reyansh Mehta,Cardiothoracic Surgery,Pericardial disease; Coronary artery disease; Pleural effusion; Congenital heart defects,Male
+DR0116,Dr. Sumit Shah,Cardiothoracic Surgery,Pericardial disease; Congenital heart defects; Coronary artery disease; Mediastinal masses; Shortness of breath; Pleural effusion,Male
+DR0117,Dr. Mohit Modi,Cardiothoracic Surgery,Chest pain; Pericardial disease; Pleural effusion; Shortness of breath; Aortic aneurysm; Chest trauma; Congenital heart defects,Female
+DR0118,Dr. Shaurya Modi,Cardiothoracic Surgery,Coronary artery disease; Heart valve disease; Pneumothorax,Female
+DR0119,Dr. Kavi Malhotra,Cardiothoracic Surgery,Mediastinal masses; Congenital heart defects; Pneumothorax; Pericardial disease,Female
+DR0120,Dr. Krishna Rao,Cardiothoracic Surgery,Heart valve disease; Pericardial disease; Shortness of breath,Male
+DR0121,Dr. Advait Chandra,Cardiothoracic Surgery,Chest trauma; Chest pain; Pericardial disease; Shortness of breath,Male
+DR0122,Dr. Savita Malhotra,Cardiothoracic Surgery,Mediastinal masses; Pneumothorax; Pericardial disease; Lung tumors; Aortic aneurysm; Chest pain; Heart valve disease,Female
+DR0123,Dr. Sunita Das,Cardiothoracic Surgery,Chest trauma; Heart valve disease; Pericardial disease,Male
+DR0124,Dr. Sunil Gill,Cardiothoracic Surgery,Congenital heart defects; Heart valve disease; Lung tumors; Chest pain; Mediastinal masses; Shortness of breath,Female
+DR0125,Dr. Umesh Kohli,Cardiothoracic Surgery,Coronary artery disease; Heart valve disease; Aortic aneurysm; Chest trauma; Pneumothorax; Pleural effusion; Shortness of breath,Female
+DR0126,Dr. Ira Singh,Cardiothoracic Surgery,Chest trauma; Chest pain; Congenital heart defects; Pericardial disease,Female
+DR0127,Dr. Diya Arora,Cardiothoracic Surgery,Pleural effusion; Chest pain; Congenital heart defects; Pericardial disease; Chest trauma; Lung tumors; Pneumothorax,Male
+DR0128,Dr. Naresh Mitra,Cardiothoracic Surgery,Aortic aneurysm; Pericardial disease; Lung tumors; Congenital heart defects; Heart valve disease; Mediastinal masses,Female
+DR0129,Dr. Deepak Das,Critical Care Medicine,Cardiac arrest; Severe trauma; Multi-organ failure; Post-operative complications; Respiratory failure,Female
+DR0130,Dr. Prakash Shah,Critical Care Medicine,Stroke; Severe trauma; Severe infections,Female
+DR0131,Dr. Ravi Kapoor,Critical Care Medicine,Severe pneumonia; Sepsis; Poisoning,Male
+DR0132,Dr. Mahesh Kurup,Critical Care Medicine,Acute kidney injury; Respiratory failure; Severe infections; Post-operative complications; Cardiac arrest; Severe trauma; Diabetic ketoacidosis,Male
+DR0133,Dr. Ritesh Dutta,Critical Care Medicine,Poisoning; Severe infections; Severe pneumonia; Shock; Stroke; Severe trauma,Female
+DR0134,Dr. Anita Dutta,Critical Care Medicine,Shock; Stroke; Severe infections; Diabetic ketoacidosis; Severe pneumonia,Female
+DR0135,Dr. Aadhya Kumar,Critical Care Medicine,Severe infections; Cardiac arrest; Diabetic ketoacidosis; Stroke,Male
+DR0136,Dr. Ritesh Mann,Critical Care Medicine,Cardiac arrest; Diabetic ketoacidosis; Acute kidney injury; Poisoning,Male
+DR0137,Dr. Mukesh Mukherjee,Critical Care Medicine,Severe trauma; Stroke; Severe pneumonia; Multi-organ failure,Male
+DR0138,Dr. Prisha Verma,Critical Care Medicine,Post-operative complications; Severe trauma; Severe pneumonia; Cardiac arrest; Multi-organ failure; Stroke,Female
+DR0139,Dr. Ritesh Paul,Critical Care Medicine,Stroke; Poisoning; Acute kidney injury,Female
+DR0140,Dr. Chetan Mitra,Critical Care Medicine,Severe trauma; Diabetic ketoacidosis; Shock,Female
+DR0141,Dr. Anil Gandhi,Critical Care Medicine,Severe infections; Respiratory failure; Diabetic ketoacidosis,Male
+DR0142,Dr. Sumit Gill,Critical Care Medicine,Severe pneumonia; Shock; Severe trauma,Male
+DR0143,Dr. Aditya Sethi,Critical Care Medicine,Diabetic ketoacidosis; Cardiac arrest; Severe trauma; Post-operative complications,Male
+DR0144,Dr. Ashok Grewal,Critical Care Medicine,Stroke; Diabetic ketoacidosis; Severe infections; Multi-organ failure; Shock,Male
+DR0145,Dr. Ayaan Gill,Critical Care Medicine,Severe pneumonia; Multi-organ failure; Respiratory failure; Stroke; Cardiac arrest; Diabetic ketoacidosis,Female
+DR0146,Dr. Rudra Sidhu,Critical Care Medicine,Acute kidney injury; Respiratory failure; Shock,Female
+DR0147,Dr. Aadya Rao,Critical Care Medicine,Post-operative complications; Sepsis; Multi-organ failure; Acute kidney injury; Severe pneumonia; Cardiac arrest,Female
+DR0148,Dr. Vedant Bajwa,Critical Care Medicine,Multi-organ failure; Sepsis; Shock; Cardiac arrest,Male
+DR0149,Dr. Pihu Paul,Critical Care Medicine,Stroke; Respiratory failure; Severe infections; Post-operative complications; Cardiac arrest; Acute kidney injury,Male
+DR0150,Dr. Atharv Das,Critical Care Medicine,Acute kidney injury; Sepsis; Cardiac arrest; Multi-organ failure; Severe pneumonia; Post-operative complications,Male
+DR0151,Dr. Umesh Khanna,Critical Care Medicine,Acute kidney injury; Multi-organ failure; Cardiac arrest; Severe trauma; Sepsis; Respiratory failure; Diabetic ketoacidosis,Female
+DR0152,Dr. Ramesh Patel,Critical Care Medicine,Multi-organ failure; Acute kidney injury; Stroke; Cardiac arrest; Respiratory failure,Male
+DR0153,Dr. Krishna Khanna,Critical Care Medicine,Severe trauma; Acute kidney injury; Shock; Sepsis; Post-operative complications,Male
+DR0154,Dr. Ashok Nair,Critical Care Medicine,Severe infections; Respiratory failure; Multi-organ failure; Sepsis; Acute kidney injury,Female
+DR0155,Dr. Kabir Saha,Critical Care Medicine,Sepsis; Post-operative complications; Respiratory failure,Female
+DR0156,Dr. Diya Kaur,Critical Care Medicine,Post-operative complications; Respiratory failure; Multi-organ failure; Stroke; Acute kidney injury; Diabetic ketoacidosis,Female
+DR0157,Dr. Ira Malhotra,Critical Care Medicine,Cardiac arrest; Shock; Stroke; Sepsis; Severe pneumonia; Acute kidney injury,Female
+DR0158,Dr. Fatima Nambiar,Critical Care Medicine,Diabetic ketoacidosis; Severe infections; Multi-organ failure; Stroke; Sepsis; Shock; Severe pneumonia,Female
+DR0159,Dr. Pari Bose,Critical Care Medicine,Cardiac arrest; Severe infections; Diabetic ketoacidosis; Severe pneumonia; Shock; Stroke,Female
+DR0160,Dr. Umesh Jain,Critical Care Medicine,Diabetic ketoacidosis; Respiratory failure; Multi-organ failure; Severe infections; Poisoning,Male
+DR0161,Dr. Umesh Kohli,Dermatology,Dry skin; Skin pigmentation; Nail problems; Wrinkles; Acne,Female
+DR0162,Dr. Suresh Malhotra,Dermatology,Wrinkles; Psoriasis; Skin rash; Itching; Dry skin,Female
+DR0163,Dr. Dinesh Singhal,Dermatology,Skin cancer; Oily skin; Melasma; Acne; Allergic reactions; Itching,Male
+DR0164,Dr. Reyansh Bindra,Dermatology,Eczema; Hair loss; Skin infections; Oily skin; Nail problems; Dry skin; Acne,Female
+DR0165,Dr. Sunita Verma,Dermatology,Vitiligo; Skin pigmentation; Skin rash; Eczema; Psoriasis; Hair loss,Female
+DR0166,Dr. Ramesh Krishna,Dermatology,Melasma; Allergic reactions; Oily skin; Eczema; Moles,Female
+DR0167,Dr. Vikash Singhal,Dermatology,Skin pigmentation; Nail problems; Itching,Male
+DR0168,Dr. Ganesh Malhotra,Dermatology,Skin rash; Psoriasis; Skin pigmentation; Acne; Age spots; Melasma; Allergic reactions,Female
+DR0169,Dr. Atharv Banerjee,Dermatology,Acne; Skin infections; Vitiligo; Nail problems; Psoriasis; Melasma; Hair loss,Female
+DR0170,Dr. Tara Kohli,Dermatology,Skin pigmentation; Skin rash; Skin cancer; Age spots; Wrinkles; Moles; Hair loss,Male
+DR0171,Dr. Ishaan Grewal,Dermatology,Age spots; Oily skin; Wrinkles; Psoriasis; Skin pigmentation; Hair loss,Male
+DR0172,Dr. Dinesh Chopra,Dermatology,Psoriasis; Vitiligo; Acne; Age spots; Skin infections; Wrinkles; Skin rash,Male
+DR0173,Dr. Ramesh Reddy,Dermatology,Skin cancer; Allergic reactions; Age spots; Melasma,Female
+DR0174,Dr. Sunil Varma,Dermatology,Acne; Hair loss; Skin rash,Female
+DR0175,Dr. Aadya Iyer,Dermatology,Dry skin; Hair loss; Skin pigmentation,Female
+DR0176,Dr. Shreya Iyer,Dermatology,Skin infections; Skin rash; Eczema; Psoriasis; Oily skin,Male
+DR0177,Dr. Shaurya Mann,Dermatology,Eczema; Skin infections; Age spots; Skin rash,Female
+DR0178,Dr. Anika Sandhu,Dermatology,Moles; Eczema; Allergic reactions; Hair loss; Skin infections; Psoriasis,Male
+DR0179,Dr. Ananya Malhotra,Dermatology,Skin infections; Allergic reactions; Skin pigmentation; Skin rash; Dry skin,Male
+DR0180,Dr. Fatima Brar,Dermatology,Skin pigmentation; Melasma; Wrinkles; Dry skin; Skin cancer; Acne,Female
+DR0181,Dr. Kapil Bose,Dermatology,Dry skin; Eczema; Melasma,Male
+DR0182,Dr. Aadya Nair,Dermatology,Skin infections; Nail problems; Skin rash; Itching,Female
+DR0183,Dr. Sunita Mittal,Dermatology,Wrinkles; Skin pigmentation; Hair loss; Oily skin; Vitiligo; Skin rash,Male
+DR0184,Dr. Atharv Reddy,Dermatology,Itching; Age spots; Oily skin; Vitiligo; Dry skin,Female
+DR0185,Dr. Pihu Singh,Dermatology,Skin pigmentation; Melasma; Psoriasis; Oily skin,Male
+DR0186,Dr. Navya Mann,Dermatology,Skin infections; Hair loss; Allergic reactions; Skin pigmentation; Oily skin; Vitiligo; Nail problems,Male
+DR0187,Dr. Lalita Malhotra,Dermatology,Hair loss; Wrinkles; Skin cancer,Female
+DR0188,Dr. Sunita Banerjee,Dermatology,Psoriasis; Allergic reactions; Skin cancer; Wrinkles; Dry skin; Oily skin,Male
+DR0189,Dr. Tara Shah,Dermatology,Moles; Melasma; Dry skin; Hair loss; Skin rash; Itching; Age spots,Female
+DR0190,Dr. Kiara Nair,Dermatology,Skin pigmentation; Psoriasis; Vitiligo,Male
+DR0191,Dr. Aryan Sidhu,Dermatology,Oily skin; Eczema; Psoriasis,Female
+DR0192,Dr. Chetan Mann,Dermatology,Vitiligo; Dry skin; Moles; Wrinkles; Skin cancer; Psoriasis; Age spots,Male
+DR0193,Dr. Pari Reddy,Emergency Medicine,Poisoning; Burns; Overdose; Abdominal pain,Male
+DR0194,Dr. Manoj Bose,Emergency Medicine,Severe bleeding; Fractures; Trauma,Male
+DR0195,Dr. Kiara Dutta,Emergency Medicine,Abdominal pain; Seizures; Allergic reactions; Chest pain,Male
+DR0196,Dr. Aryan Ghosh,Emergency Medicine,Heart attack; Burns; Head injury,Female
+DR0197,Dr. Chetan Saha,Emergency Medicine,Poisoning; Trauma; Severe bleeding,Female
+DR0198,Dr. Shaurya Dutta,Emergency Medicine,Poisoning; Allergic reactions; Overdose; Chest pain; Stroke symptoms,Male
+DR0199,Dr. Krishna Dhillon,Emergency Medicine,Trauma; Fractures; Overdose,Female
+DR0200,Dr. Ravi Panicker,Emergency Medicine,Seizures; Heart attack; Fever; Fractures,Male
+DR0201,Dr. Navya Chandra,Emergency Medicine,Poisoning; Shock; Fever; Burns; Overdose; Seizures; Trauma,Male
+DR0202,Dr. Inaya Mehta,Emergency Medicine,Poisoning; Burns; Fever,Female
+DR0203,Dr. Kavya Bindra,Emergency Medicine,Fractures; Shortness of breath; Head injury; Chest pain; Severe bleeding; Burns,Female
+DR0204,Dr. Aryan Modi,Emergency Medicine,Abdominal pain; Heart attack; Trauma; Overdose; Chest pain,Female
+DR0205,Dr. Rudra Rao,Emergency Medicine,Fever; Burns; Fractures,Female
+DR0206,Dr. Shreya Grewal,Emergency Medicine,Fractures; Trauma; Fever; Severe bleeding; Allergic reactions,Female
+DR0207,Dr. Shaurya Krishna,Emergency Medicine,Chest pain; Head injury; Burns; Severe bleeding,Male
+DR0208,Dr. Manoj Gupta,Emergency Medicine,Chest pain; Shortness of breath; Fever,Male
+DR0209,Dr. Sumit Patel,Emergency Medicine,Overdose; Head injury; Allergic reactions; Stroke symptoms; Heart attack; Fractures,Female
+DR0210,Dr. Ajit Mukherjee,Emergency Medicine,Fever; Shock; Chest pain,Female
+DR0211,Dr. Ganesh Dhillon,Emergency Medicine,Fever; Head injury; Trauma; Shock; Fractures; Overdose; Severe bleeding,Female
+DR0212,Dr. Myra Bindra,Emergency Medicine,Allergic reactions; Fever; Severe bleeding; Heart attack; Head injury; Chest pain,Male
+DR0213,Dr. Aarav Brar,Emergency Medicine,Heart attack; Overdose; Fever; Severe bleeding; Allergic reactions; Seizures; Poisoning,Male
+DR0214,Dr. Dinesh Sen,Emergency Medicine,Overdose; Shortness of breath; Heart attack; Burns,Male
+DR0215,Dr. Shaurya Bajwa,Emergency Medicine,Shortness of breath; Burns; Trauma; Allergic reactions; Head injury; Stroke symptoms; Overdose,Female
+DR0216,Dr. Vivaan Bhatia,Emergency Medicine,Heart attack; Fractures; Chest pain; Head injury; Trauma; Allergic reactions,Female
+DR0217,Dr. Naresh Malhotra,Emergency Medicine,Head injury; Heart attack; Stroke symptoms; Burns; Severe bleeding; Overdose,Female
+DR0218,Dr. Kabir Rao,Emergency Medicine,Shortness of breath; Head injury; Trauma; Allergic reactions; Burns,Male
+DR0219,Dr. Geeta Brar,Emergency Medicine,Heart attack; Allergic reactions; Stroke symptoms; Poisoning,Female
+DR0220,Dr. Sumit Malhotra,Emergency Medicine,Severe bleeding; Stroke symptoms; Heart attack; Seizures,Male
+DR0221,Dr. Sunita Goel,Emergency Medicine,Shortness of breath; Trauma; Heart attack; Abdominal pain; Allergic reactions; Head injury,Male
+DR0222,Dr. Navya Bose,Emergency Medicine,Shortness of breath; Shock; Overdose; Allergic reactions; Heart attack; Trauma,Male
+DR0223,Dr. Ramesh Sandhu,Emergency Medicine,Poisoning; Trauma; Fever; Severe bleeding; Overdose; Seizures; Head injury,Male
+DR0224,Dr. Fatima Varma,Emergency Medicine,Burns; Stroke symptoms; Fever; Severe bleeding; Poisoning; Overdose; Head injury,Female
+DR0225,Dr. Vedant Paul,Endocrinology,Thyroid disorders; PCOS; Adrenal disorders; Metabolic disorders; Bone diseases; Weight loss; Weight gain,Female
+DR0226,Dr. Rahul Nambiar,Endocrinology,Irregular periods; Fatigue; Diabetes; Weight loss,Male
+DR0227,Dr. Tara Saha,Endocrinology,Fatigue; PCOS; Growth disorders; Thyroid disorders; Pituitary disorders; Weight loss,Female
+DR0228,Dr. Umesh Malhotra,Endocrinology,Adrenal disorders; Weight gain; Irregular periods; Weight loss; Metabolic disorders,Female
+DR0229,Dr. Dinesh Kurup,Endocrinology,PCOS; Pituitary disorders; Growth disorders; Adrenal disorders; Metabolic disorders,Female
+DR0230,Dr. Diya Nair,Endocrinology,Diabetes; Pituitary disorders; Metabolic disorders; Adrenal disorders; Thyroid disorders,Female
+DR0231,Dr. Ayaan Varma,Endocrinology,PCOS; Hormone imbalances; Fatigue,Male
+DR0232,Dr. Ravi Malhotra,Endocrinology,Pituitary disorders; Adrenal disorders; PCOS,Female
+DR0233,Dr. Pari Prasad,Endocrinology,Pituitary disorders; PCOS; Metabolic disorders,Female
+DR0234,Dr. Prakash Gupta,Endocrinology,Weight gain; Fatigue; Diabetes; Pituitary disorders; Bone diseases; Weight loss; Growth disorders,Female
+DR0235,Dr. Ayaan Sethi,Endocrinology,Growth disorders; Weight gain; PCOS; Hormone imbalances,Female
+DR0236,Dr. Ira Ghosh,Endocrinology,Irregular periods; PCOS; Diabetes; Weight loss; Thyroid disorders; Bone diseases,Female
+DR0237,Dr. Lalita Dutta,Endocrinology,Growth disorders; Diabetes; Weight loss; PCOS; Thyroid disorders; Pituitary disorders,Female
+DR0238,Dr. Sai Singhal,Endocrinology,Hormone imbalances; Pituitary disorders; Growth disorders; Diabetes,Male
+DR0239,Dr. Inaya Krishna,Endocrinology,PCOS; Diabetes; Fatigue; Weight gain,Female
+DR0240,Dr. Ganesh Jain,Endocrinology,Diabetes; Thyroid disorders; Weight loss; PCOS; Pituitary disorders; Growth disorders; Adrenal disorders,Male
+DR0241,Dr. Amit Bindra,Endocrinology,Bone diseases; Pituitary disorders; Growth disorders,Female
+DR0242,Dr. Sita Sethi,Endocrinology,Bone diseases; Metabolic disorders; PCOS; Thyroid disorders; Pituitary disorders; Diabetes,Male
+DR0243,Dr. Manoj Singhal,Endocrinology,Pituitary disorders; PCOS; Diabetes; Weight loss; Metabolic disorders; Adrenal disorders; Hormone imbalances,Female
+DR0244,Dr. Kapil Singh,Endocrinology,Fatigue; Bone diseases; Irregular periods; Adrenal disorders,Male
+DR0245,Dr. Mohit Bindra,Endocrinology,Growth disorders; Thyroid disorders; Bone diseases; Pituitary disorders; Weight loss,Male
+DR0246,Dr. Sunita Kurup,Endocrinology,Growth disorders; Weight loss; Irregular periods,Female
+DR0247,Dr. Lalit Grewal,Endocrinology,Weight gain; Growth disorders; Metabolic disorders; Diabetes; Fatigue; Hormone imbalances,Female
+DR0248,Dr. Pihu Varma,Endocrinology,Thyroid disorders; Metabolic disorders; Hormone imbalances,Female
+DR0249,Dr. Prisha Brar,Endocrinology,Metabolic disorders; Weight loss; PCOS; Hormone imbalances; Thyroid disorders; Weight gain,Male
+DR0250,Dr. Mohit Rao,Endocrinology,Hormone imbalances; Pituitary disorders; PCOS,Female
+DR0251,Dr. Kavi Bajwa,Endocrinology,Fatigue; Diabetes; Metabolic disorders; Growth disorders; Bone diseases; Hormone imbalances,Female
+DR0252,Dr. Sita Gill,Endocrinology,PCOS; Irregular periods; Adrenal disorders,Male
+DR0253,Dr. Prisha Banerjee,Endocrinology,Metabolic disorders; Hormone imbalances; Fatigue; Diabetes,Male
+DR0254,Dr. Aadya Kohli,Endocrinology,Diabetes; Metabolic disorders; Irregular periods; Growth disorders; Weight loss; Bone diseases,Male
+DR0255,Dr. Pari Pillai,Endocrinology,Growth disorders; Metabolic disorders; Pituitary disorders; Irregular periods; Bone diseases; Hormone imbalances; Weight loss,Male
+DR0256,Dr. Dinesh Patel,Endocrinology,Irregular periods; Bone diseases; Diabetes,Female
+DR0257,Dr. Aryan Khanna,Family Medicine,Back pain; High cholesterol; Diabetes; Anxiety; Fever,Female
+DR0258,Dr. Kapil Sandhu,Family Medicine,Cold; Fatigue; Weight management; Back pain,Female
+DR0259,Dr. Geeta Reddy,Family Medicine,Cold; Headache; Back pain; Chronic disease management,Female
+DR0260,Dr. Ritesh Menon,Family Medicine,Preventive care; Weight management; Cold; Cough; Headache,Male
+DR0261,Dr. Suresh Agarwal,Family Medicine,Cough; Weight management; Back pain; Anxiety; Flu; Diabetes; Preventive care,Male
+DR0262,Dr. Ira Kaur,Family Medicine,Fatigue; Cough; Fever; Preventive care; Flu,Female
+DR0263,Dr. Atharv Chatterjee,Family Medicine,Preventive care; Depression; Hypertension,Male
+DR0264,Dr. Vinod Bansal,Family Medicine,Flu; Sleep disorders; Back pain; Cough; Weight management,Female
+DR0265,Dr. Kavya Nambiar,Family Medicine,Flu; Sleep disorders; Diabetes; Cough; Weight management; Anxiety; Hypertension,Male
+DR0266,Dr. Kiara Gupta,Family Medicine,Sleep disorders; Diabetes; Depression; Flu,Male
+DR0267,Dr. Kavya Bajwa,Family Medicine,Cold; Back pain; Sleep disorders,Female
+DR0268,Dr. Manoj Mittal,Family Medicine,Fatigue; Sleep disorders; Anxiety; Back pain,Female
+DR0269,Dr. Sai Shah,Family Medicine,Depression; Fatigue; Diabetes; Flu,Male
+DR0270,Dr. Kavya Chatterjee,Family Medicine,Weight management; Anxiety; Flu; Depression; Diabetes; High cholesterol; Hypertension,Male
+DR0271,Dr. Atharv Kaur,Family Medicine,Flu; Sleep disorders; Depression; Headache,Male
+DR0272,Dr. Krishna Varma,Family Medicine,Depression; High cholesterol; Hypertension; Weight management; Diabetes,Male
+DR0273,Dr. Ishaan Brar,Family Medicine,Preventive care; Flu; Fatigue; Headache,Male
+DR0274,Dr. Ravi Chopra,Family Medicine,Fever; Back pain; Flu; Headache; Fatigue,Female
+DR0275,Dr. Arjun Kaur,Family Medicine,Preventive care; Sleep disorders; Fever; Weight management; Back pain; Cold; Depression,Male
+DR0276,Dr. Ramesh Verma,Family Medicine,Headache; Weight management; High cholesterol; Flu; Cough,Female
+DR0277,Dr. Ishaan Chandra,Family Medicine,Back pain; Cold; High cholesterol; Flu; Anxiety; Hypertension,Male
+DR0278,Dr. Pihu Grewal,Family Medicine,Headache; Cough; Fever,Female
+DR0279,Dr. Prakash Mehta,Family Medicine,Hypertension; Back pain; Cold; Headache; Fatigue; Fever; Anxiety,Male
+DR0280,Dr. Lalita Paul,Family Medicine,Chronic disease management; Headache; Diabetes; Cough; Fever; High cholesterol; Weight management,Female
+DR0281,Dr. Deepak Prasad,Family Medicine,Depression; Back pain; Headache; Flu; Preventive care; High cholesterol; Anxiety,Female
+DR0282,Dr. Chetan Dutta,Family Medicine,Cold; Preventive care; Headache,Male
+DR0283,Dr. Sai Khanna,Family Medicine,Fever; Sleep disorders; Back pain; Anxiety; Headache; Weight management,Male
+DR0284,Dr. Ramesh Shah,Family Medicine,Diabetes; Sleep disorders; Chronic disease management; High cholesterol; Fatigue,Female
+DR0285,Dr. Reyansh Arora,Family Medicine,Cough; Headache; Chronic disease management; Fever; Preventive care; High cholesterol; Hypertension,Male
+DR0286,Dr. Pari Kumar,Family Medicine,Fever; Weight management; Back pain,Male
+DR0287,Dr. Rahul Bindra,Family Medicine,Preventive care; Cough; Sleep disorders; Diabetes; Fever; Weight management,Male
+DR0288,Dr. Anita Paul,Family Medicine,Fever; Depression; Flu; Hypertension; Cough; Back pain,Male
+DR0289,Dr. Kavita Kapoor,Gastroenterology,Hemorrhoids; Heartburn; Gallbladder problems; Constipation,Male
+DR0290,Dr. Prisha Iyer,Gastroenterology,Gallbladder problems; Pancreatic disorders; Diarrhea,Female
+DR0291,Dr. Naresh Sen,Gastroenterology,Nausea; Abdominal pain; Vomiting; Gallbladder problems,Male
+DR0292,Dr. Pranav Bansal,Gastroenterology,Acid reflux; Diarrhea; Vomiting; Heartburn; Gallbladder problems,Female
+DR0293,Dr. Sai Kaur,Gastroenterology,Pancreatic disorders; Liver disease; Hemorrhoids; Vomiting; Acid reflux,Female
+DR0294,Dr. Reyansh Kumar,Gastroenterology,Abdominal pain; Constipation; Hemorrhoids; Heartburn; Diarrhea; Stomach ulcers; Pancreatic disorders,Male
+DR0295,Dr. Lalita Kapoor,Gastroenterology,Heartburn; Vomiting; Hemorrhoids,Female
+DR0296,Dr. Krishna Malhotra,Gastroenterology,Bloating; Acid reflux; Pancreatic disorders; Abdominal pain,Female
+DR0297,Dr. Pari Kapoor,Gastroenterology,Constipation; Gallbladder problems; Pancreatic disorders; Hemorrhoids; Liver disease,Male
+DR0298,Dr. Anita Nair,Gastroenterology,Vomiting; Heartburn; Abdominal pain; Liver disease; Pancreatic disorders; Constipation,Male
+DR0299,Dr. Rudra Paul,Gastroenterology,Nausea; Constipation; Heartburn,Male
+DR0300,Dr. Krishna Dhillon,Gastroenterology,Vomiting; Acid reflux; Abdominal pain,Male
+DR0301,Dr. Rita Chandra,Gastroenterology,Constipation; Diarrhea; Liver disease; Inflammatory bowel disease,Female
+DR0302,Dr. Vedant Das,Gastroenterology,Stomach ulcers; Gallbladder problems; Bloating; Nausea,Female
+DR0303,Dr. Deepak Jain,Gastroenterology,Heartburn; Inflammatory bowel disease; Bloating,Male
+DR0304,Dr. Sai Gill,Gastroenterology,Heartburn; Inflammatory bowel disease; Diarrhea; Vomiting; Stomach ulcers; Gallbladder problems; Nausea,Male
+DR0305,Dr. Fatima Gandhi,Gastroenterology,Liver disease; Nausea; Vomiting; Diarrhea; Bloating; Stomach ulcers; Heartburn,Male
+DR0306,Dr. Vihaan Khanna,Gastroenterology,Acid reflux; Heartburn; Stomach ulcers; Nausea; Liver disease,Male
+DR0307,Dr. Amit Prasad,Gastroenterology,Constipation; Acid reflux; Pancreatic disorders; Liver disease; Abdominal pain; Nausea; Heartburn,Male
+DR0308,Dr. Vedant Roy,Gastroenterology,Nausea; Heartburn; Pancreatic disorders; Gallbladder problems,Male
+DR0309,Dr. Ritesh Iyer,Gastroenterology,Hemorrhoids; Bloating; Diarrhea; Gallbladder problems; Stomach ulcers; Nausea; Vomiting,Male
+DR0310,Dr. Ravi Gupta,Gastroenterology,Bloating; Diarrhea; Nausea; Heartburn; Hemorrhoids,Male
+DR0311,Dr. Aditya Grewal,Gastroenterology,Hemorrhoids; Gallbladder problems; Abdominal pain; Inflammatory bowel disease,Female
+DR0312,Dr. Pavan Arora,Gastroenterology,Gallbladder problems; Heartburn; Stomach ulcers; Acid reflux; Vomiting,Female
+DR0313,Dr. Zara Sandhu,Gastroenterology,Abdominal pain; Constipation; Nausea,Male
+DR0314,Dr. Vivaan Chopra,Gastroenterology,Pancreatic disorders; Inflammatory bowel disease; Gallbladder problems; Acid reflux; Liver disease; Hemorrhoids,Female
+DR0315,Dr. Prakash Mittal,Gastroenterology,Inflammatory bowel disease; Liver disease; Pancreatic disorders; Nausea; Constipation; Hemorrhoids; Abdominal pain,Male
+DR0316,Dr. Ira Mukherjee,Gastroenterology,Constipation; Hemorrhoids; Acid reflux; Stomach ulcers; Gallbladder problems; Liver disease; Pancreatic disorders,Male
+DR0317,Dr. Vikash Bose,Gastroenterology,Nausea; Gallbladder problems; Stomach ulcers; Pancreatic disorders,Female
+DR0318,Dr. Kavya Saha,Gastroenterology,Gallbladder problems; Pancreatic disorders; Nausea; Bloating; Heartburn,Male
+DR0319,Dr. Anita Dhillon,Gastroenterology,Heartburn; Bloating; Acid reflux; Gallbladder problems; Liver disease; Vomiting,Male
+DR0320,Dr. Ishaan Shah,Gastroenterology,Diarrhea; Vomiting; Liver disease; Inflammatory bowel disease; Gallbladder problems; Stomach ulcers,Female
+DR0321,Dr. Umesh Saha,General Surgery,Post-operative complications; Hernias; Skin lesions,Female
+DR0322,Dr. Riya Patel,General Surgery,Abdominal pain; Gallbladder problems; Skin lesions; Thyroid nodules; Post-operative complications; Wound care,Male
+DR0323,Dr. Chetan Bose,General Surgery,Wound care; Abdominal pain; Trauma; Post-operative complications; Bowel obstruction; Appendicitis,Female
+DR0324,Dr. Rita Mittal,General Surgery,Trauma; Gallbladder problems; Thyroid nodules; Hernias; Breast lumps,Male
+DR0325,Dr. Pranav Singhal,General Surgery,Hernias; Appendicitis; Thyroid nodules; Bowel obstruction; Wound care; Skin lesions; Breast lumps,Male
+DR0326,Dr. Inaya Mann,General Surgery,Surgical infections; Wound care; Bowel obstruction; Hernias; Gallbladder problems,Female
+DR0327,Dr. Anil Kaur,General Surgery,Gallbladder problems; Trauma; Post-operative complications; Skin lesions,Female
+DR0328,Dr. Sunita Gill,General Surgery,Bowel obstruction; Hernias; Surgical infections; Gallbladder problems; Trauma; Skin lesions,Female
+DR0329,Dr. Anil Chatterjee,General Surgery,Appendicitis; Hernias; Wound care; Surgical infections; Trauma; Thyroid nodules,Female
+DR0330,Dr. Sara Jain,General Surgery,Surgical infections; Thyroid nodules; Gallbladder problems; Post-operative complications; Trauma; Bowel obstruction,Male
+DR0331,Dr. Vinod Mann,General Surgery,Gallbladder problems; Post-operative complications; Surgical infections; Abdominal pain; Appendicitis; Bowel obstruction,Female
+DR0332,Dr. Naresh Malhotra,General Surgery,Wound care; Bowel obstruction; Skin lesions; Hernias; Trauma,Male
+DR0333,Dr. Inaya Chopra,General Surgery,Abdominal pain; Gallbladder problems; Thyroid nodules; Post-operative complications; Surgical infections; Wound care; Hernias,Female
+DR0334,Dr. Kapil Singh,General Surgery,Post-operative complications; Wound care; Breast lumps; Bowel obstruction; Hernias,Male
+DR0335,Dr. Saanvi Gandhi,General Surgery,Thyroid nodules; Appendicitis; Skin lesions; Surgical infections; Trauma; Breast lumps; Post-operative complications,Male
+DR0336,Dr. Pavan Rao,General Surgery,Thyroid nodules; Abdominal pain; Breast lumps,Male
+DR0337,Dr. Umesh Sidhu,General Surgery,Gallbladder problems; Trauma; Surgical infections; Thyroid nodules; Wound care; Abdominal pain,Female
+DR0338,Dr. Ritesh Panicker,General Surgery,Trauma; Thyroid nodules; Appendicitis; Bowel obstruction; Abdominal pain,Female
+DR0339,Dr. Aditya Chatterjee,General Surgery,Hernias; Appendicitis; Bowel obstruction; Wound care; Surgical infections; Trauma; Gallbladder problems,Male
+DR0340,Dr. Ajit Kumar,General Surgery,Gallbladder problems; Appendicitis; Surgical infections; Skin lesions,Male
+DR0341,Dr. Mohit Shah,General Surgery,Skin lesions; Surgical infections; Abdominal pain; Gallbladder problems; Wound care,Female
+DR0342,Dr. Kabir Dhillon,General Surgery,Hernias; Bowel obstruction; Gallbladder problems; Skin lesions; Post-operative complications,Male
+DR0343,Dr. Avni Malhotra,General Surgery,Wound care; Abdominal pain; Breast lumps; Trauma,Female
+DR0344,Dr. Sara Modi,General Surgery,Appendicitis; Hernias; Wound care,Male
+DR0345,Dr. Pavan Banerjee,General Surgery,Thyroid nodules; Appendicitis; Surgical infections,Female
+DR0346,Dr. Inaya Jain,General Surgery,Wound care; Gallbladder problems; Appendicitis; Abdominal pain,Female
+DR0347,Dr. Ravi Mann,General Surgery,Breast lumps; Appendicitis; Hernias,Male
+DR0348,Dr. Reyansh Nair,General Surgery,Thyroid nodules; Abdominal pain; Appendicitis,Male
+DR0349,Dr. Saanvi Mukherjee,General Surgery,Post-operative complications; Thyroid nodules; Appendicitis; Trauma; Bowel obstruction; Gallbladder problems; Skin lesions,Male
+DR0350,Dr. Kabir Malhotra,General Surgery,Post-operative complications; Bowel obstruction; Thyroid nodules; Trauma; Appendicitis; Breast lumps; Skin lesions,Female
+DR0351,Dr. Myra Shah,General Surgery,Post-operative complications; Abdominal pain; Trauma,Male
+DR0352,Dr. Kavita Pillai,General Surgery,Trauma; Appendicitis; Hernias; Abdominal pain; Breast lumps; Thyroid nodules; Post-operative complications,Female
+DR0353,Dr. Sunil Varma,Geriatrics,Polypharmacy; Incontinence; Age-related disorders,Male
+DR0354,Dr. Pranav Kapoor,Geriatrics,Depression in elderly; Mobility issues; Frailty; Multiple chronic conditions; Memory problems; Incontinence; Falls,Male
+DR0355,Dr. Prakash Bhatia,Geriatrics,Memory problems; Dementia; Incontinence; Age-related disorders,Male
+DR0356,Dr. Zara Kurup,Geriatrics,Medication management; Incontinence; Mobility issues; Osteoporosis; Memory problems; Confusion,Male
+DR0357,Dr. Vedant Sidhu,Geriatrics,Falls; Osteoporosis; Depression in elderly; Polypharmacy,Female
+DR0358,Dr. Kiara Menon,Geriatrics,Incontinence; Multiple chronic conditions; Osteoporosis,Male
+DR0359,Dr. Lalita Modi,Geriatrics,Confusion; Osteoporosis; Depression in elderly; Incontinence; Polypharmacy; Dementia,Male
+DR0360,Dr. Rajesh Banerjee,Geriatrics,Frailty; Memory problems; Falls; Confusion; Depression in elderly,Male
+DR0361,Dr. Zara Grewal,Geriatrics,Confusion; Depression in elderly; Dementia; Memory problems; Multiple chronic conditions; Polypharmacy; Age-related disorders,Female
+DR0362,Dr. Deepak Singhal,Geriatrics,Memory problems; Frailty; Medication management; Incontinence; Dementia; Osteoporosis,Male
+DR0363,Dr. Vinod Nair,Geriatrics,Age-related disorders; Memory problems; Medication management; Falls,Female
+DR0364,Dr. Atharv Kapoor,Geriatrics,Dementia; Memory problems; Mobility issues; Osteoporosis; Polypharmacy; Incontinence; Medication management,Male
+DR0365,Dr. Vivaan Mitra,Geriatrics,Dementia; Medication management; Multiple chronic conditions; Mobility issues; Osteoporosis; Falls,Male
+DR0366,Dr. Ira Agarwal,Geriatrics,Mobility issues; Polypharmacy; Memory problems; Osteoporosis; Dementia,Female
+DR0367,Dr. Savita Saha,Geriatrics,Depression in elderly; Osteoporosis; Age-related disorders,Male
+DR0368,Dr. Fatima Verma,Geriatrics,Falls; Memory problems; Mobility issues; Dementia,Male
+DR0369,Dr. Shreya Khanna,Geriatrics,Incontinence; Polypharmacy; Medication management; Depression in elderly; Memory problems,Male
+DR0370,Dr. Mahesh Kaur,Geriatrics,Mobility issues; Confusion; Frailty,Female
+DR0371,Dr. Aditya Gandhi,Geriatrics,Incontinence; Falls; Depression in elderly; Polypharmacy; Memory problems; Medication management,Female
+DR0372,Dr. Reyansh Dutta,Geriatrics,Falls; Mobility issues; Age-related disorders; Multiple chronic conditions; Confusion,Female
+DR0373,Dr. Aadya Dutta,Geriatrics,Medication management; Osteoporosis; Age-related disorders; Falls; Mobility issues; Memory problems; Frailty,Female
+DR0374,Dr. Aryan Arora,Geriatrics,Confusion; Medication management; Memory problems; Mobility issues; Incontinence; Depression in elderly,Male
+DR0375,Dr. Kavita Varma,Geriatrics,Memory problems; Polypharmacy; Falls,Male
+DR0376,Dr. Suresh Sandhu,Geriatrics,Medication management; Osteoporosis; Dementia; Memory problems; Confusion,Male
+DR0377,Dr. Sumit Nambiar,Geriatrics,Falls; Age-related disorders; Multiple chronic conditions; Dementia; Osteoporosis; Frailty; Medication management,Male
+DR0378,Dr. Rita Kumar,Geriatrics,Frailty; Memory problems; Confusion; Incontinence; Medication management; Age-related disorders,Female
+DR0379,Dr. Inaya Prasad,Geriatrics,Incontinence; Mobility issues; Age-related disorders; Medication management; Dementia; Multiple chronic conditions,Female
+DR0380,Dr. Aditya Menon,Geriatrics,Dementia; Depression in elderly; Polypharmacy,Female
+DR0381,Dr. Saanvi Chandra,Geriatrics,Dementia; Age-related disorders; Medication management; Depression in elderly; Incontinence,Female
+DR0382,Dr. Aadhya Nambiar,Geriatrics,Mobility issues; Medication management; Frailty; Age-related disorders,Female
+DR0383,Dr. Sunil Mann,Geriatrics,Osteoporosis; Memory problems; Mobility issues; Age-related disorders; Dementia; Incontinence; Frailty,Female
+DR0384,Dr. Vihaan Chatterjee,Geriatrics,Polypharmacy; Frailty; Mobility issues; Memory problems,Male
+DR0385,Dr. Anika Bajwa,Hematology,Sickle cell disease; Anemia; Blood clots; Bleeding disorders; Bone marrow disorders; Easy bruising,Female
+DR0386,Dr. Ishaan Mann,Hematology,Easy bruising; Blood clots; Anemia,Female
+DR0387,Dr. Anika Kurup,Hematology,Sickle cell disease; Recurrent infections; Bleeding disorders; Platelet disorders,Male
+DR0388,Dr. Atharv Bhatia,Hematology,Anemia; Enlarged lymph nodes; Recurrent infections; Bleeding disorders; Sickle cell disease; Hemophilia; Easy bruising,Female
+DR0389,Dr. Chetan Mehta,Hematology,Recurrent infections; Hemophilia; Thalassemia,Female
+DR0390,Dr. Fatima Sidhu,Hematology,Fatigue; Recurrent infections; Easy bruising; Blood cancers; Thalassemia; Bleeding disorders; Sickle cell disease,Male
+DR0391,Dr. Aditya Brar,Hematology,Recurrent infections; Thalassemia; Enlarged lymph nodes,Male
+DR0392,Dr. Geeta Chopra,Hematology,Bleeding disorders; Anemia; Hemophilia; Sickle cell disease,Male
+DR0393,Dr. Sumit Modi,Hematology,Platelet disorders; Enlarged lymph nodes; Easy bruising,Male
+DR0394,Dr. Ayaan Kaur,Hematology,Bone marrow disorders; Bleeding disorders; Blood clots; Fatigue; Easy bruising; Hemophilia; Sickle cell disease,Male
+DR0395,Dr. Kavya Prasad,Hematology,Blood cancers; Anemia; Recurrent infections,Male
+DR0396,Dr. Kapil Khanna,Hematology,Enlarged lymph nodes; Recurrent infections; Platelet disorders; Fatigue,Female
+DR0397,Dr. Vikash Kohli,Hematology,Hemophilia; Anemia; Platelet disorders; Thalassemia; Bone marrow disorders; Blood clots; Enlarged lymph nodes,Male
+DR0398,Dr. Kavita Chatterjee,Hematology,Easy bruising; Bone marrow disorders; Bleeding disorders; Thalassemia; Anemia; Recurrent infections; Blood cancers,Female
+DR0399,Dr. Ganesh Gandhi,Hematology,Anemia; Platelet disorders; Blood clots; Hemophilia; Fatigue; Thalassemia,Female
+DR0400,Dr. Suresh Kaur,Hematology,Fatigue; Enlarged lymph nodes; Hemophilia; Bone marrow disorders; Blood cancers; Sickle cell disease; Thalassemia,Female
+DR0401,Dr. Sita Grewal,Hematology,Thalassemia; Recurrent infections; Hemophilia; Fatigue; Blood cancers; Enlarged lymph nodes,Female
+DR0402,Dr. Suresh Bose,Hematology,Fatigue; Anemia; Thalassemia; Blood clots; Hemophilia,Male
+DR0403,Dr. Rudra Mehta,Hematology,Bone marrow disorders; Easy bruising; Platelet disorders; Sickle cell disease; Blood clots; Blood cancers,Male
+DR0404,Dr. Vikash Chandra,Hematology,Hemophilia; Enlarged lymph nodes; Blood cancers,Male
+DR0405,Dr. Sumit Reddy,Hematology,Thalassemia; Bleeding disorders; Enlarged lymph nodes; Recurrent infections; Platelet disorders; Fatigue; Bone marrow disorders,Male
+DR0406,Dr. Krishna Panicker,Hematology,Blood cancers; Thalassemia; Anemia,Female
+DR0407,Dr. Sai Prasad,Hematology,Easy bruising; Fatigue; Blood cancers; Recurrent infections; Hemophilia; Sickle cell disease,Female
+DR0408,Dr. Advait Verma,Hematology,Blood clots; Enlarged lymph nodes; Anemia; Bleeding disorders; Blood cancers,Male
+DR0409,Dr. Riya Ghosh,Hematology,Platelet disorders; Recurrent infections; Hemophilia; Bone marrow disorders,Male
+DR0410,Dr. Anika Reddy,Hematology,Fatigue; Recurrent infections; Blood clots; Bone marrow disorders; Anemia; Easy bruising; Bleeding disorders,Female
+DR0411,Dr. Sumit Dutta,Hematology,Blood cancers; Thalassemia; Platelet disorders; Easy bruising; Anemia,Male
+DR0412,Dr. Aadya Bansal,Hematology,Hemophilia; Anemia; Blood clots; Fatigue; Recurrent infections,Male
+DR0413,Dr. Suresh Sidhu,Hematology,Bone marrow disorders; Enlarged lymph nodes; Thalassemia; Bleeding disorders; Hemophilia,Female
+DR0414,Dr. Rita Sethi,Hematology,Hemophilia; Platelet disorders; Easy bruising; Blood clots,Female
+DR0415,Dr. Ritesh Saha,Hematology,Recurrent infections; Enlarged lymph nodes; Easy bruising; Thalassemia,Female
+DR0416,Dr. Suresh Chopra,Hematology,Bone marrow disorders; Anemia; Thalassemia; Easy bruising; Platelet disorders; Sickle cell disease,Female
+DR0417,Dr. Ishaan Mukherjee,Infectious Disease,Infections; Skin infections; Blood infections,Male
+DR0418,Dr. Rajesh Gill,Infectious Disease,Bone infections; Skin infections; Tuberculosis; Fever,Female
+DR0419,Dr. Mohit Kaur,Infectious Disease,Antibiotic resistance; Pneumonia; Infections; Travel-related infections; HIV/AIDS; Bone infections,Male
+DR0420,Dr. Atharv Patel,Infectious Disease,Blood infections; Urinary tract infections; Malaria; Tuberculosis; HIV/AIDS; Bone infections; Fever,Male
+DR0421,Dr. Vivaan Panicker,Infectious Disease,HIV/AIDS; Infections; Tuberculosis; Bone infections; Skin infections; Antibiotic resistance; Pneumonia,Male
+DR0422,Dr. Sumit Mann,Infectious Disease,Skin infections; Fever; Urinary tract infections; Blood infections,Male
+DR0423,Dr. Ajit Dutta,Infectious Disease,Dengue; Bone infections; Travel-related infections; Blood infections; Pneumonia,Male
+DR0424,Dr. Rohit Mukherjee,Infectious Disease,Urinary tract infections; Skin infections; Hepatitis; Blood infections; Typhoid; Bone infections,Female
+DR0425,Dr. Ira Nair,Infectious Disease,Bone infections; Dengue; Blood infections,Female
+DR0426,Dr. Avni Reddy,Infectious Disease,Travel-related infections; Skin infections; Antibiotic resistance; Fever; HIV/AIDS; Infections; Tuberculosis,Male
+DR0427,Dr. Tara Krishna,Infectious Disease,HIV/AIDS; Pneumonia; Malaria; Blood infections,Male
+DR0428,Dr. Ira Khanna,Infectious Disease,Tuberculosis; Fever; HIV/AIDS; Antibiotic resistance; Blood infections; Travel-related infections; Pneumonia,Female
+DR0429,Dr. Aryan Singh,Infectious Disease,Fever; Typhoid; Infections; Skin infections; Hepatitis,Female
+DR0430,Dr. Mahesh Sandhu,Infectious Disease,Tuberculosis; Skin infections; Typhoid; Travel-related infections,Female
+DR0431,Dr. Fatima Agarwal,Infectious Disease,Dengue; Typhoid; Hepatitis; Bone infections; Urinary tract infections; Tuberculosis; Antibiotic resistance,Female
+DR0432,Dr. Ravi Krishna,Infectious Disease,Antibiotic resistance; Blood infections; Dengue; Malaria; Urinary tract infections,Male
+DR0433,Dr. Aditya Mann,Infectious Disease,Malaria; Infections; Dengue; Antibiotic resistance,Female
+DR0434,Dr. Rohit Chandra,Infectious Disease,Antibiotic resistance; Hepatitis; Blood infections; Dengue,Female
+DR0435,Dr. Aryan Saha,Infectious Disease,Antibiotic resistance; Urinary tract infections; Blood infections; Dengue; Infections; HIV/AIDS,Female
+DR0436,Dr. Mohit Reddy,Infectious Disease,Travel-related infections; Blood infections; Antibiotic resistance; Hepatitis; Fever,Male
+DR0437,Dr. Rudra Verma,Infectious Disease,Travel-related infections; Pneumonia; Infections; Typhoid; Fever; Malaria; Skin infections,Female
+DR0438,Dr. Saanvi Bansal,Infectious Disease,Hepatitis; Tuberculosis; HIV/AIDS; Pneumonia; Antibiotic resistance,Male
+DR0439,Dr. Chetan Chopra,Infectious Disease,Pneumonia; Tuberculosis; Antibiotic resistance; Urinary tract infections; Fever; Infections; Malaria,Female
+DR0440,Dr. Vedant Sen,Infectious Disease,HIV/AIDS; Skin infections; Pneumonia; Malaria; Antibiotic resistance; Travel-related infections,Female
+DR0441,Dr. Ashok Chandra,Infectious Disease,Bone infections; Antibiotic resistance; Travel-related infections; Hepatitis; Urinary tract infections; Infections; Tuberculosis,Female
+DR0442,Dr. Aarav Das,Infectious Disease,Travel-related infections; Skin infections; Malaria; Infections,Female
+DR0443,Dr. Mahesh Kurup,Infectious Disease,Pneumonia; HIV/AIDS; Fever; Malaria; Urinary tract infections; Infections,Male
+DR0444,Dr. Shreya Shah,Infectious Disease,Urinary tract infections; Blood infections; Fever; Antibiotic resistance,Female
+DR0445,Dr. Lalita Kapoor,Infectious Disease,Hepatitis; Tuberculosis; Infections; Travel-related infections; Pneumonia,Female
+DR0446,Dr. Navya Verma,Infectious Disease,Antibiotic resistance; Tuberculosis; Skin infections; Infections; Typhoid; Blood infections; Fever,Female
+DR0447,Dr. Zara Grewal,Infectious Disease,Malaria; Hepatitis; Tuberculosis; Urinary tract infections; Skin infections,Female
+DR0448,Dr. Sunil Mukherjee,Infectious Disease,Blood infections; Tuberculosis; Urinary tract infections; Typhoid; Malaria,Female
+DR0449,Dr. Deepak Patel,Internal Medicine,Fever; Weight loss; Liver disease; High cholesterol,Male
+DR0450,Dr. Pranav Goel,Internal Medicine,Shortness of breath; Kidney disease; Weight gain; Fever; Hypertension; Chest pain; Joint pain,Male
+DR0451,Dr. Chetan Paul,Internal Medicine,High cholesterol; Weight loss; Fever; Diabetes; Headache,Male
+DR0452,Dr. Sita Khanna,Internal Medicine,Muscle pain; Fatigue; Chest pain; Weight loss,Male
+DR0453,Dr. Priya Patel,Internal Medicine,Kidney disease; Fatigue; Fever; Chest pain; Abdominal pain; Joint pain,Male
+DR0454,Dr. Rajesh Kurup,Internal Medicine,Diabetes; Headache; Weight gain; Weight loss; High cholesterol; Fever; Liver disease,Female
+DR0455,Dr. Deepak Kurup,Internal Medicine,Headache; Shortness of breath; Dizziness; High cholesterol,Male
+DR0456,Dr. Saanvi Mann,Internal Medicine,Liver disease; Dizziness; Muscle pain; Shortness of breath; Kidney disease,Male
+DR0457,Dr. Rohit Kumar,Internal Medicine,Abdominal pain; Chest pain; Weight loss; Diabetes; Liver disease; Fatigue; High cholesterol,Male
+DR0458,Dr. Mamta Modi,Internal Medicine,High cholesterol; Hypertension; Muscle pain; Chest pain; Weight gain; Fatigue; Diabetes,Male
+DR0459,Dr. Prakash Bansal,Internal Medicine,Hypertension; Abdominal pain; Liver disease; Weight loss,Male
+DR0460,Dr. Pari Mukherjee,Internal Medicine,Weight loss; Kidney disease; Headache; Dizziness; Shortness of breath,Female
+DR0461,Dr. Navya Mittal,Internal Medicine,Fever; Muscle pain; Fatigue,Male
+DR0462,Dr. Pihu Nambiar,Internal Medicine,Headache; Joint pain; High cholesterol; Abdominal pain,Female
+DR0463,Dr. Lalita Goel,Internal Medicine,Weight gain; Diabetes; Headache,Male
+DR0464,Dr. Myra Dhillon,Internal Medicine,Shortness of breath; Kidney disease; Weight loss; Muscle pain; Joint pain; Headache,Female
+DR0465,Dr. Suresh Sharma,Internal Medicine,Hypertension; Joint pain; Weight gain; Kidney disease; Diabetes; Fatigue; Muscle pain,Female
+DR0466,Dr. Pihu Bose,Internal Medicine,Liver disease; Weight loss; Abdominal pain; Dizziness; Chest pain,Female
+DR0467,Dr. Sai Kapoor,Internal Medicine,Dizziness; Hypertension; Weight gain; Weight loss; Chest pain; High cholesterol,Female
+DR0468,Dr. Ramesh Dhillon,Internal Medicine,Shortness of breath; Joint pain; Weight gain; Hypertension,Male
+DR0469,Dr. Zara Sethi,Internal Medicine,Joint pain; Weight gain; Abdominal pain; Diabetes; Kidney disease; Headache,Female
+DR0470,Dr. Lalit Bindra,Internal Medicine,Liver disease; Fatigue; Muscle pain; Diabetes; Headache; Dizziness,Male
+DR0471,Dr. Pranav Sidhu,Internal Medicine,Headache; Shortness of breath; Fatigue; Joint pain; Weight gain; Hypertension,Female
+DR0472,Dr. Kiara Das,Internal Medicine,Weight gain; Muscle pain; Fatigue,Female
+DR0473,Dr. Ashok Rao,Internal Medicine,Hypertension; Diabetes; Chest pain; Kidney disease,Female
+DR0474,Dr. Vivaan Banerjee,Internal Medicine,Dizziness; High cholesterol; Chest pain,Male
+DR0475,Dr. Kabir Mittal,Internal Medicine,Liver disease; High cholesterol; Kidney disease; Dizziness; Hypertension; Chest pain,Male
+DR0476,Dr. Kavi Grewal,Internal Medicine,Dizziness; Headache; Fever; Weight gain; Abdominal pain; Diabetes,Male
+DR0477,Dr. Pari Roy,Internal Medicine,Shortness of breath; High cholesterol; Weight loss; Abdominal pain; Muscle pain; Diabetes; Joint pain,Female
+DR0478,Dr. Aditya Patel,Internal Medicine,Headache; Liver disease; Dizziness; High cholesterol; Shortness of breath; Diabetes,Female
+DR0479,Dr. Ajit Rao,Internal Medicine,Headache; Muscle pain; Weight gain; Kidney disease,Female
+DR0480,Dr. Umesh Mittal,Internal Medicine,Joint pain; High cholesterol; Headache,Female
+DR0481,Dr. Savita Goel,Nephrology,Fatigue; Protein in urine; Blood in urine,Female
+DR0482,Dr. Arjun Roy,Nephrology,Protein in urine; Kidney stones; Electrolyte imbalances; Kidney disease; Blood in urine,Male
+DR0483,Dr. Rohit Goel,Nephrology,Kidney disease; Kidney stones; Swelling; Fatigue; Electrolyte imbalances; Dialysis complications,Female
+DR0484,Dr. Mahesh Brar,Nephrology,Protein in urine; Decreased urination; Nausea,Female
+DR0485,Dr. Fatima Mehta,Nephrology,Kidney disease; High blood pressure; Electrolyte imbalances; Fatigue; Swelling; Frequent urination,Male
+DR0486,Dr. Rajesh Verma,Nephrology,Frequent urination; High blood pressure; Blood in urine; Electrolyte imbalances; Swelling; Kidney stones; Protein in urine,Female
+DR0487,Dr. Ganesh Nair,Nephrology,Decreased urination; Electrolyte imbalances; High blood pressure,Female
+DR0488,Dr. Mahesh Kaur,Nephrology,High blood pressure; Protein in urine; Kidney stones; Frequent urination; Swelling; Electrolyte imbalances,Female
+DR0489,Dr. Ramesh Mittal,Nephrology,High blood pressure; Dialysis complications; Kidney stones; Decreased urination; Fatigue,Male
+DR0490,Dr. Kavi Kaur,Nephrology,Kidney stones; Kidney disease; Fatigue; Protein in urine; Blood in urine; Frequent urination; Decreased urination,Male
+DR0491,Dr. Saanvi Sethi,Nephrology,Protein in urine; Kidney disease; Electrolyte imbalances; Decreased urination; Frequent urination; Fatigue,Female
+DR0492,Dr. Advait Malhotra,Nephrology,Blood in urine; Kidney disease; Swelling; Protein in urine; Kidney stones,Female
+DR0493,Dr. Kapil Grewal,Nephrology,Fatigue; Decreased urination; Dialysis complications,Male
+DR0494,Dr. Mukesh Pillai,Nephrology,Fatigue; Blood in urine; Electrolyte imbalances; High blood pressure; Decreased urination,Male
+DR0495,Dr. Ravi Rao,Nephrology,Nausea; Decreased urination; Electrolyte imbalances; Kidney disease; Fatigue,Female
+DR0496,Dr. Suresh Menon,Nephrology,Nausea; Fatigue; Kidney stones,Female
+DR0497,Dr. Aarav Pillai,Nephrology,Decreased urination; Protein in urine; Nausea; Dialysis complications; Fatigue,Male
+DR0498,Dr. Pavan Nambiar,Nephrology,Decreased urination; Dialysis complications; Frequent urination; Blood in urine; Kidney disease,Female
+DR0499,Dr. Avni Banerjee,Nephrology,Swelling; Blood in urine; Electrolyte imbalances; Nausea; Protein in urine,Female
+DR0500,Dr. Rahul Bajwa,Nephrology,Decreased urination; Dialysis complications; Nausea; High blood pressure,Male
+DR0501,Dr. Ravi Kurup,Nephrology,Fatigue; High blood pressure; Swelling,Female
+DR0502,Dr. Sai Dhillon,Nephrology,Kidney disease; Blood in urine; High blood pressure,Female
+DR0503,Dr. Lalit Mehta,Nephrology,Fatigue; Kidney disease; Frequent urination; Kidney stones; Nausea; Electrolyte imbalances,Male
+DR0504,Dr. Mohit Nair,Nephrology,Swelling; Fatigue; Dialysis complications; Kidney stones; High blood pressure; Decreased urination; Nausea,Male
+DR0505,Dr. Savita Gill,Nephrology,Kidney disease; Decreased urination; Protein in urine; Swelling,Male
+DR0506,Dr. Kapil Banerjee,Nephrology,Frequent urination; Kidney disease; Fatigue; Dialysis complications; Nausea,Female
+DR0507,Dr. Mahesh Varma,Nephrology,Kidney disease; Nausea; Fatigue; Blood in urine; Frequent urination; Electrolyte imbalances; High blood pressure,Male
+DR0508,Dr. Vivaan Kohli,Nephrology,Kidney stones; Nausea; Kidney disease; High blood pressure; Blood in urine; Frequent urination,Male
+DR0509,Dr. Priya Sen,Nephrology,Decreased urination; Electrolyte imbalances; Kidney disease; High blood pressure; Blood in urine; Swelling; Dialysis complications,Male
+DR0510,Dr. Savita Singh,Nephrology,Protein in urine; Nausea; Kidney stones; Kidney disease; Swelling; High blood pressure,Female
+DR0511,Dr. Sumit Chopra,Nephrology,Frequent urination; Kidney stones; Kidney disease; Electrolyte imbalances; High blood pressure,Female
+DR0512,Dr. Aadya Paul,Nephrology,Nausea; Electrolyte imbalances; Kidney disease; Blood in urine; Fatigue,Female
+DR0513,Dr. Fatima Brar,Neurology,Memory problems; Stroke; Tingling,Female
+DR0514,Dr. Mukesh Mehta,Neurology,Numbness; Multiple sclerosis; Seizures,Male
+DR0515,Dr. Priya Sandhu,Neurology,Memory problems; Vision problems; Numbness; Weakness; Multiple sclerosis; Speech problems; Tremors,Male
+DR0516,Dr. Mahesh Mitra,Neurology,Speech problems; Seizures; Tingling,Male
+DR0517,Dr. Mamta Nambiar,Neurology,Weakness; Dizziness; Multiple sclerosis; Chronic pain; Memory problems,Female
+DR0518,Dr. Ganesh Mitra,Neurology,Numbness; Memory problems; Headache; Tremors; Chronic pain,Male
+DR0519,Dr. Ajit Jain,Neurology,Stroke; Tremors; Speech problems; Memory problems; Numbness; Balance problems; Weakness,Female
+DR0520,Dr. Mahesh Agarwal,Neurology,Weakness; Headache; Vision problems; Chronic pain,Female
+DR0521,Dr. Aarav Mukherjee,Neurology,Numbness; Memory problems; Seizures; Chronic pain; Stroke,Male
+DR0522,Dr. Atharv Mukherjee,Neurology,Chronic pain; Vision problems; Movement disorders; Multiple sclerosis,Female
+DR0523,Dr. Kavya Khanna,Neurology,Speech problems; Headache; Stroke; Vision problems; Seizures; Balance problems,Male
+DR0524,Dr. Kapil Kohli,Neurology,Stroke; Memory problems; Numbness; Chronic pain; Tingling,Female
+DR0525,Dr. Vinod Paul,Neurology,Chronic pain; Balance problems; Epilepsy; Multiple sclerosis; Movement disorders,Male
+DR0526,Dr. Shreya Prasad,Neurology,Seizures; Tingling; Balance problems; Dizziness,Male
+DR0527,Dr. Advait Dutta,Neurology,Movement disorders; Balance problems; Tremors; Tingling,Male
+DR0528,Dr. Amit Sandhu,Neurology,Weakness; Stroke; Speech problems,Male
+DR0529,Dr. Vedant Chopra,Neurology,Chronic pain; Multiple sclerosis; Headache; Seizures; Epilepsy; Dizziness; Movement disorders,Female
+DR0530,Dr. Sita Banerjee,Neurology,Headache; Balance problems; Stroke; Movement disorders,Female
+DR0531,Dr. Vihaan Banerjee,Neurology,Vision problems; Speech problems; Seizures; Tremors; Memory problems; Chronic pain,Male
+DR0532,Dr. Mukesh Sen,Neurology,Speech problems; Tingling; Dizziness,Female
+DR0533,Dr. Lalita Dhillon,Neurology,Numbness; Vision problems; Balance problems; Epilepsy,Male
+DR0534,Dr. Atharv Varma,Neurology,Seizures; Dizziness; Movement disorders,Male
+DR0535,Dr. Mohit Khanna,Neurology,Stroke; Weakness; Multiple sclerosis; Chronic pain; Dizziness; Seizures,Male
+DR0536,Dr. Lalita Singh,Neurology,Multiple sclerosis; Chronic pain; Epilepsy; Balance problems; Vision problems,Male
+DR0537,Dr. Manoj Sidhu,Neurology,Headache; Movement disorders; Numbness; Tingling; Epilepsy; Balance problems; Weakness,Male
+DR0538,Dr. Aarav Kumar,Neurology,Headache; Stroke; Tremors,Female
+DR0539,Dr. Anika Sethi,Neurology,Balance problems; Memory problems; Dizziness; Vision problems,Female
+DR0540,Dr. Anika Brar,Neurology,Stroke; Memory problems; Seizures; Numbness; Tingling,Male
+DR0541,Dr. Kiara Prasad,Neurology,Dizziness; Memory problems; Speech problems; Vision problems; Chronic pain; Balance problems; Seizures,Female
+DR0542,Dr. Naresh Modi,Neurology,Chronic pain; Dizziness; Movement disorders; Memory problems; Seizures; Weakness,Male
+DR0543,Dr. Sumit Nambiar,Neurology,Headache; Numbness; Dizziness; Multiple sclerosis; Seizures,Male
+DR0544,Dr. Sunita Bindra,Neurology,Epilepsy; Vision problems; Tingling; Chronic pain,Male
+DR0545,Dr. Navya Kumar,Neurosurgery,Herniated discs; Stroke; Spinal cord injuries; Brain tumors; Severe headaches; Neck pain; Seizures,Female
+DR0546,Dr. Pihu Gill,Neurosurgery,Head trauma; Herniated discs; Spinal deformities; Brain tumors; Stroke,Male
+DR0547,Dr. Sita Gandhi,Neurosurgery,Spinal deformities; Nerve compression; Head trauma; Herniated discs; Spinal cord injuries,Male
+DR0548,Dr. Advait Dhillon,Neurosurgery,Spinal deformities; Stroke; Seizures; Movement disorders; Brain tumors,Female
+DR0549,Dr. Mohit Singhal,Neurosurgery,Neck pain; Nerve compression; Brain tumors; Stroke; Seizures; Spinal deformities; Head trauma,Male
+DR0550,Dr. Ravi Patel,Neurosurgery,Neck pain; Head trauma; Spinal cord injuries; Seizures; Brain tumors; Spinal deformities,Female
+DR0551,Dr. Deepak Paul,Neurosurgery,Severe headaches; Head trauma; Spinal deformities; Brain tumors; Stroke,Male
+DR0552,Dr. Manoj Arora,Neurosurgery,Neck pain; Nerve compression; Seizures; Herniated discs,Male
+DR0553,Dr. Ravi Gupta,Neurosurgery,Stroke; Nerve compression; Spinal cord injuries; Severe headaches; Movement disorders; Herniated discs,Male
+DR0554,Dr. Ishaan Pillai,Neurosurgery,Head trauma; Spinal deformities; Nerve compression; Severe headaches; Chronic back pain,Female
+DR0555,Dr. Savita Brar,Neurosurgery,Head trauma; Seizures; Chronic back pain; Neck pain,Female
+DR0556,Dr. Rudra Bindra,Neurosurgery,Nerve compression; Seizures; Severe headaches; Stroke; Spinal cord injuries,Male
+DR0557,Dr. Rohit Sen,Neurosurgery,Stroke; Severe headaches; Head trauma,Female
+DR0558,Dr. Ramesh Singh,Neurosurgery,Brain tumors; Spinal cord injuries; Neck pain; Spinal deformities; Nerve compression; Herniated discs; Head trauma,Male
+DR0559,Dr. Aadhya Nair,Neurosurgery,Neck pain; Herniated discs; Severe headaches; Nerve compression; Seizures,Female
+DR0560,Dr. Vivaan Goel,Neurosurgery,Severe headaches; Brain tumors; Movement disorders; Chronic back pain; Spinal deformities; Seizures,Female
+DR0561,Dr. Aarav Gandhi,Neurosurgery,Movement disorders; Seizures; Chronic back pain; Spinal deformities; Stroke; Neck pain,Female
+DR0562,Dr. Deepak Grewal,Neurosurgery,Nerve compression; Neck pain; Stroke; Brain tumors; Severe headaches,Male
+DR0563,Dr. Advait Arora,Neurosurgery,Brain tumors; Spinal cord injuries; Nerve compression,Male
+DR0564,Dr. Ravi Das,Neurosurgery,Spinal cord injuries; Head trauma; Brain tumors,Male
+DR0565,Dr. Inaya Das,Neurosurgery,Chronic back pain; Spinal deformities; Stroke; Seizures; Movement disorders; Head trauma; Spinal cord injuries,Male
+DR0566,Dr. Ajit Jain,Neurosurgery,Spinal deformities; Spinal cord injuries; Severe headaches; Movement disorders; Head trauma; Nerve compression; Stroke,Female
+DR0567,Dr. Ishaan Gandhi,Neurosurgery,Chronic back pain; Spinal cord injuries; Stroke; Nerve compression; Neck pain,Female
+DR0568,Dr. Dinesh Iyer,Neurosurgery,Head trauma; Herniated discs; Spinal deformities; Stroke,Female
+DR0569,Dr. Anika Sen,Neurosurgery,Spinal cord injuries; Seizures; Head trauma; Chronic back pain,Male
+DR0570,Dr. Deepak Arora,Neurosurgery,Spinal cord injuries; Neck pain; Spinal deformities; Movement disorders; Seizures,Male
+DR0571,Dr. Ishaan Gandhi,Neurosurgery,Neck pain; Stroke; Spinal cord injuries; Nerve compression; Movement disorders; Spinal deformities,Male
+DR0572,Dr. Ayaan Kapoor,Neurosurgery,Spinal deformities; Stroke; Severe headaches; Neck pain; Spinal cord injuries; Seizures; Brain tumors,Male
+DR0573,Dr. Sunita Gill,Neurosurgery,Neck pain; Chronic back pain; Seizures; Movement disorders,Female
+DR0574,Dr. Savita Sidhu,Neurosurgery,Spinal cord injuries; Neck pain; Brain tumors; Nerve compression; Severe headaches,Male
+DR0575,Dr. Ashok Prasad,Neurosurgery,Spinal cord injuries; Movement disorders; Chronic back pain; Spinal deformities; Stroke; Herniated discs; Seizures,Male
+DR0576,Dr. Rohit Chatterjee,Neurosurgery,Stroke; Spinal cord injuries; Nerve compression,Male
+DR0577,Dr. Vinod Mittal,Obstetrics and Gynecology,PCOS; Contraception; Postpartum care; Endometriosis,Female
+DR0578,Dr. Aadya Chatterjee,Obstetrics and Gynecology,Pregnancy symptoms; Postpartum care; Pelvic pain; Breast pain; Irregular periods; Contraception; PCOS,Male
+DR0579,Dr. Atharv Kohli,Obstetrics and Gynecology,Vaginal discharge; Endometriosis; Contraception,Female
+DR0580,Dr. Aarav Khanna,Obstetrics and Gynecology,Infertility; Pelvic pain; Endometriosis; Postpartum care; PCOS; Pregnancy symptoms,Male
+DR0581,Dr. Fatima Kurup,Obstetrics and Gynecology,Pregnancy symptoms; Menopause symptoms; Endometriosis; Breast pain; Vaginal discharge; Infertility,Male
+DR0582,Dr. Arjun Sen,Obstetrics and Gynecology,Pregnancy symptoms; Postpartum care; Breast pain; Irregular periods; Heavy bleeding; Menopause symptoms; Vaginal discharge,Female
+DR0583,Dr. Atharv Reddy,Obstetrics and Gynecology,Pelvic pain; Endometriosis; Postpartum care; Prenatal care; Pregnancy symptoms; Infertility,Female
+DR0584,Dr. Ritesh Ghosh,Obstetrics and Gynecology,Postpartum care; Vaginal discharge; Infertility; Pregnancy symptoms; Prenatal care; Breast pain,Male
+DR0585,Dr. Diya Verma,Obstetrics and Gynecology,Menopause symptoms; Contraception; Heavy bleeding; Postpartum care; Pregnancy symptoms,Female
+DR0586,Dr. Inaya Nair,Obstetrics and Gynecology,Endometriosis; Contraception; Pelvic pain; PCOS; Breast pain; Prenatal care,Male
+DR0587,Dr. Mamta Reddy,Obstetrics and Gynecology,PCOS; Irregular periods; Endometriosis; Pelvic pain; Contraception; Vaginal discharge; Menopause symptoms,Male
+DR0588,Dr. Mohit Kaur,Obstetrics and Gynecology,Contraception; PCOS; Heavy bleeding,Female
+DR0589,Dr. Sara Modi,Obstetrics and Gynecology,Heavy bleeding; Endometriosis; Postpartum care; Contraception; Infertility; Pelvic pain,Male
+DR0590,Dr. Anika Jain,Obstetrics and Gynecology,Postpartum care; Menopause symptoms; Breast pain,Female
+DR0591,Dr. Inaya Brar,Obstetrics and Gynecology,Contraception; Menopause symptoms; Postpartum care; Infertility; PCOS,Male
+DR0592,Dr. Krishna Sethi,Obstetrics and Gynecology,Breast pain; Pregnancy symptoms; Contraception; Menopause symptoms; Postpartum care; Heavy bleeding; Pelvic pain,Female
+DR0593,Dr. Vivaan Roy,Obstetrics and Gynecology,Menopause symptoms; Infertility; Postpartum care; Pelvic pain,Male
+DR0594,Dr. Ravi Prasad,Obstetrics and Gynecology,Breast pain; Menopause symptoms; Infertility,Female
+DR0595,Dr. Advait Jain,Obstetrics and Gynecology,Infertility; Menopause symptoms; Contraception; Breast pain; Vaginal discharge; Prenatal care; Pregnancy symptoms,Female
+DR0596,Dr. Ravi Banerjee,Obstetrics and Gynecology,PCOS; Endometriosis; Contraception,Female
+DR0597,Dr. Savita Singhal,Obstetrics and Gynecology,Contraception; Irregular periods; Infertility,Female
+DR0598,Dr. Priya Grewal,Obstetrics and Gynecology,Contraception; Pelvic pain; Vaginal discharge; Breast pain; Postpartum care; Pregnancy symptoms; PCOS,Male
+DR0599,Dr. Sara Agarwal,Obstetrics and Gynecology,Prenatal care; Irregular periods; Pelvic pain; Postpartum care; Contraception; Heavy bleeding; Infertility,Female
+DR0600,Dr. Amit Sidhu,Obstetrics and Gynecology,Irregular periods; Heavy bleeding; Contraception; Infertility; Pregnancy symptoms,Male
+DR0601,Dr. Mahesh Brar,Obstetrics and Gynecology,Vaginal discharge; Infertility; Irregular periods; Prenatal care; Postpartum care; Heavy bleeding; Menopause symptoms,Female
+DR0602,Dr. Avni Mittal,Obstetrics and Gynecology,Irregular periods; Heavy bleeding; Contraception; Endometriosis; Postpartum care; Menopause symptoms; Prenatal care,Female
+DR0603,Dr. Suresh Gill,Obstetrics and Gynecology,Infertility; Contraception; Heavy bleeding; Postpartum care,Female
+DR0604,Dr. Sunita Jain,Obstetrics and Gynecology,Pelvic pain; Prenatal care; Contraception,Female
+DR0605,Dr. Arjun Pillai,Obstetrics and Gynecology,Breast pain; Endometriosis; Pelvic pain; Heavy bleeding; Vaginal discharge; Pregnancy symptoms; Menopause symptoms,Male
+DR0606,Dr. Pihu Patel,Obstetrics and Gynecology,Postpartum care; Pelvic pain; Vaginal discharge; Irregular periods; PCOS; Contraception; Infertility,Male
+DR0607,Dr. Chetan Modi,Obstetrics and Gynecology,Menopause symptoms; Heavy bleeding; Pregnancy symptoms,Female
+DR0608,Dr. Ravi Bindra,Obstetrics and Gynecology,Infertility; Prenatal care; Irregular periods; Postpartum care,Male
+DR0609,Dr. Chetan Bansal,Oncology,Persistent cough; Persistent fatigue; Cancer screening,Male
+DR0610,Dr. Aryan Iyer,Oncology,Cancer symptoms; Blood in stool; Chronic pain; Blood in urine; Chemotherapy side effects,Male
+DR0611,Dr. Vedant Brar,Oncology,Cancer screening; Blood in urine; Cancer symptoms; Changes in moles,Female
+DR0612,Dr. Vikash Prasad,Oncology,Unexplained weight loss; Unusual lumps; Cancer screening; Chronic pain; Cancer symptoms,Female
+DR0613,Dr. Manoj Verma,Oncology,Cancer symptoms; Chemotherapy side effects; Persistent fatigue; Blood in stool; Persistent cough; Unexplained weight loss; Radiation side effects,Female
+DR0614,Dr. Suresh Panicker,Oncology,Unexplained weight loss; Chronic pain; Cancer screening,Female
+DR0615,Dr. Ananya Bajwa,Oncology,Unexplained weight loss; Changes in moles; Persistent cough; Radiation side effects; Chemotherapy side effects,Female
+DR0616,Dr. Saanvi Prasad,Oncology,Unusual lumps; Persistent fatigue; Chemotherapy side effects,Female
+DR0617,Dr. Pari Iyer,Oncology,Blood in urine; Blood in stool; Unusual lumps; Chronic pain; Chemotherapy side effects,Female
+DR0618,Dr. Kapil Rao,Oncology,Cancer symptoms; Chronic pain; Blood in stool; Unusual lumps; Unexplained weight loss,Male
+DR0619,Dr. Vikash Nair,Oncology,Chemotherapy side effects; Unexplained weight loss; Cancer symptoms; Changes in moles; Persistent cough; Blood in stool; Chronic pain,Female
+DR0620,Dr. Ira Krishna,Oncology,Blood in stool; Chemotherapy side effects; Chronic pain,Male
+DR0621,Dr. Prakash Sharma,Oncology,Cancer screening; Blood in stool; Cancer symptoms; Persistent fatigue; Radiation side effects; Unexplained weight loss,Male
+DR0622,Dr. Priya Mukherjee,Oncology,Radiation side effects; Chemotherapy side effects; Changes in moles; Persistent fatigue; Cancer symptoms,Female
+DR0623,Dr. Advait Singh,Oncology,Cancer symptoms; Blood in urine; Persistent fatigue; Cancer screening; Persistent cough,Female
+DR0624,Dr. Sumit Goel,Oncology,Changes in moles; Chemotherapy side effects; Persistent fatigue,Male
+DR0625,Dr. Rohit Gupta,Oncology,Chronic pain; Changes in moles; Persistent fatigue; Cancer symptoms; Blood in stool,Female
+DR0626,Dr. Ira Mitra,Oncology,Blood in stool; Chronic pain; Persistent fatigue; Changes in moles; Blood in urine,Female
+DR0627,Dr. Manoj Krishna,Oncology,Unusual lumps; Cancer symptoms; Chronic pain,Female
+DR0628,Dr. Ananya Patel,Oncology,Blood in stool; Blood in urine; Chemotherapy side effects; Changes in moles; Persistent cough; Cancer screening,Male
+DR0629,Dr. Tara Malhotra,Oncology,Blood in stool; Cancer symptoms; Cancer screening,Female
+DR0630,Dr. Deepak Kohli,Oncology,Unusual lumps; Unexplained weight loss; Changes in moles,Male
+DR0631,Dr. Riya Saha,Oncology,Unexplained weight loss; Changes in moles; Chronic pain; Radiation side effects,Male
+DR0632,Dr. Pihu Shah,Oncology,Unexplained weight loss; Chemotherapy side effects; Unusual lumps; Cancer screening; Radiation side effects; Blood in urine,Female
+DR0633,Dr. Pari Malhotra,Oncology,Radiation side effects; Cancer screening; Chemotherapy side effects; Blood in urine; Cancer symptoms,Male
+DR0634,Dr. Kavya Mukherjee,Oncology,Chronic pain; Cancer symptoms; Radiation side effects; Chemotherapy side effects; Cancer screening; Blood in urine,Female
+DR0635,Dr. Kiara Paul,Oncology,Unexplained weight loss; Chemotherapy side effects; Blood in urine,Female
+DR0636,Dr. Prisha Mittal,Oncology,Chemotherapy side effects; Unexplained weight loss; Cancer screening; Blood in urine; Blood in stool,Female
+DR0637,Dr. Ajit Ghosh,Oncology,Unusual lumps; Persistent cough; Radiation side effects; Chronic pain; Changes in moles; Blood in stool,Male
+DR0638,Dr. Saanvi Gandhi,Oncology,Blood in urine; Unusual lumps; Blood in stool; Cancer symptoms,Male
+DR0639,Dr. Diya Bose,Oncology,Radiation side effects; Cancer screening; Blood in urine; Chronic pain,Female
+DR0640,Dr. Deepak Chatterjee,Oncology,Changes in moles; Cancer symptoms; Blood in stool,Male
+DR0641,Dr. Fatima Nambiar,Ophthalmology,Eye injuries; Flashing lights; Dry eyes,Male
+DR0642,Dr. Kabir Chatterjee,Ophthalmology,Floaters; Vision problems; Flashing lights; Blurred vision,Female
+DR0643,Dr. Kavita Sharma,Ophthalmology,Flashing lights; Cataracts; Red eyes,Male
+DR0644,Dr. Shreya Mitra,Ophthalmology,Diabetic retinopathy; Eye injuries; Vision problems,Female
+DR0645,Dr. Umesh Bhatia,Ophthalmology,Diabetic retinopathy; Double vision; Eye injuries,Female
+DR0646,Dr. Sita Sandhu,Ophthalmology,Glaucoma; Eye pain; Eye injuries; Cataracts; Night blindness; Red eyes; Blurred vision,Male
+DR0647,Dr. Lalita Grewal,Ophthalmology,Flashing lights; Dry eyes; Cataracts; Red eyes; Eye pain; Eye injuries; Floaters,Female
+DR0648,Dr. Pari Das,Ophthalmology,Blurred vision; Macular degeneration; Red eyes,Male
+DR0649,Dr. Arjun Gill,Ophthalmology,Double vision; Cataracts; Eye injuries,Female
+DR0650,Dr. Kavya Agarwal,Ophthalmology,Double vision; Red eyes; Cataracts; Floaters; Glaucoma,Female
+DR0651,Dr. Mahesh Sharma,Ophthalmology,Glaucoma; Eye pain; Diabetic retinopathy,Female
+DR0652,Dr. Vinod Arora,Ophthalmology,Flashing lights; Vision problems; Glaucoma; Blurred vision; Macular degeneration; Cataracts; Red eyes,Male
+DR0653,Dr. Riya Kurup,Ophthalmology,Floaters; Blurred vision; Red eyes; Flashing lights; Diabetic retinopathy; Double vision; Eye pain,Female
+DR0654,Dr. Sara Bajwa,Ophthalmology,Macular degeneration; Floaters; Eye injuries; Dry eyes; Red eyes,Female
+DR0655,Dr. Prisha Mittal,Ophthalmology,Macular degeneration; Blurred vision; Eye injuries,Male
+DR0656,Dr. Diya Brar,Ophthalmology,Night blindness; Eye pain; Dry eyes; Floaters,Female
+DR0657,Dr. Arjun Sharma,Ophthalmology,Diabetic retinopathy; Eye injuries; Eye pain; Flashing lights; Floaters,Male
+DR0658,Dr. Kavi Mittal,Ophthalmology,Night blindness; Macular degeneration; Dry eyes; Blurred vision,Male
+DR0659,Dr. Vedant Gandhi,Ophthalmology,Floaters; Diabetic retinopathy; Cataracts; Glaucoma; Eye pain,Male
+DR0660,Dr. Aditya Sharma,Ophthalmology,Glaucoma; Eye pain; Flashing lights; Night blindness; Red eyes,Female
+DR0661,Dr. Savita Paul,Ophthalmology,Diabetic retinopathy; Macular degeneration; Cataracts; Red eyes; Glaucoma; Double vision; Eye pain,Female
+DR0662,Dr. Aarav Malhotra,Ophthalmology,Dry eyes; Cataracts; Night blindness,Female
+DR0663,Dr. Mohit Nambiar,Ophthalmology,Glaucoma; Cataracts; Dry eyes,Male
+DR0664,Dr. Aryan Bose,Ophthalmology,Eye pain; Night blindness; Blurred vision,Male
+DR0665,Dr. Aditya Chandra,Ophthalmology,Double vision; Cataracts; Eye injuries; Floaters; Red eyes,Male
+DR0666,Dr. Savita Sharma,Ophthalmology,Eye pain; Eye injuries; Double vision; Cataracts,Male
+DR0667,Dr. Pranav Sharma,Ophthalmology,Dry eyes; Vision problems; Floaters; Glaucoma; Red eyes; Blurred vision,Male
+DR0668,Dr. Ajit Sethi,Ophthalmology,Vision problems; Floaters; Blurred vision; Eye injuries; Dry eyes; Cataracts; Red eyes,Female
+DR0669,Dr. Ira Sandhu,Ophthalmology,Blurred vision; Macular degeneration; Vision problems; Flashing lights; Dry eyes,Male
+DR0670,Dr. Naresh Kumar,Ophthalmology,Diabetic retinopathy; Eye injuries; Flashing lights,Female
+DR0671,Dr. Inaya Pillai,Ophthalmology,Double vision; Vision problems; Glaucoma; Flashing lights; Diabetic retinopathy; Blurred vision,Male
+DR0672,Dr. Fatima Varma,Ophthalmology,Dry eyes; Red eyes; Glaucoma; Cataracts,Female
+DR0673,Dr. Aadya Bansal,Orthopedics,Swelling; Deformities; Limited mobility; Ligament tears; Fractures,Male
+DR0674,Dr. Navya Bose,Orthopedics,Limited mobility; Bone pain; Sports injuries; Arthritis; Chronic pain; Neck pain,Female
+DR0675,Dr. Aadhya Mehta,Orthopedics,Joint pain; Stiffness; Deformities; Sports injuries,Male
+DR0676,Dr. Ishaan Sandhu,Orthopedics,Limited mobility; Osteoporosis; Muscle strains; Sports injuries; Swelling; Joint pain; Fractures,Male
+DR0677,Dr. Prakash Mitra,Orthopedics,Chronic pain; Limited mobility; Ligament tears; Fractures,Female
+DR0678,Dr. Aditya Menon,Orthopedics,Arthritis; Osteoporosis; Neck pain; Deformities,Female
+DR0679,Dr. Ashok Bansal,Orthopedics,Neck pain; Swelling; Back pain,Female
+DR0680,Dr. Fatima Bansal,Orthopedics,Limited mobility; Arthritis; Muscle strains; Chronic pain; Sports injuries,Female
+DR0681,Dr. Umesh Modi,Orthopedics,Back pain; Joint pain; Ligament tears; Stiffness,Male
+DR0682,Dr. Fatima Nair,Orthopedics,Limited mobility; Arthritis; Stiffness,Female
+DR0683,Dr. Vivaan Mukherjee,Orthopedics,Stiffness; Swelling; Deformities; Neck pain,Male
+DR0684,Dr. Inaya Sethi,Orthopedics,Fractures; Limited mobility; Neck pain; Chronic pain; Back pain; Bone pain,Female
+DR0685,Dr. Lalita Roy,Orthopedics,Muscle strains; Arthritis; Limited mobility; Swelling; Bone pain; Osteoporosis,Male
+DR0686,Dr. Pari Mitra,Orthopedics,Limited mobility; Deformities; Joint pain; Ligament tears; Bone pain,Male
+DR0687,Dr. Pavan Sidhu,Orthopedics,Limited mobility; Fractures; Back pain; Ligament tears,Female
+DR0688,Dr. Ananya Sharma,Orthopedics,Deformities; Fractures; Bone pain; Neck pain; Chronic pain; Arthritis; Joint pain,Female
+DR0689,Dr. Ravi Gill,Orthopedics,Muscle strains; Arthritis; Joint pain; Neck pain; Ligament tears,Male
+DR0690,Dr. Ishaan Malhotra,Orthopedics,Osteoporosis; Muscle strains; Ligament tears; Deformities; Bone pain; Neck pain; Stiffness,Male
+DR0691,Dr. Ritesh Kohli,Orthopedics,Sports injuries; Ligament tears; Joint pain; Stiffness; Limited mobility,Male
+DR0692,Dr. Prisha Nair,Orthopedics,Ligament tears; Chronic pain; Limited mobility,Female
+DR0693,Dr. Pavan Singh,Orthopedics,Swelling; Arthritis; Bone pain; Ligament tears; Deformities; Muscle strains,Female
+DR0694,Dr. Amit Nair,Orthopedics,Neck pain; Osteoporosis; Joint pain; Fractures; Sports injuries; Ligament tears,Female
+DR0695,Dr. Ishaan Goel,Orthopedics,Muscle strains; Neck pain; Bone pain; Arthritis; Swelling; Ligament tears,Male
+DR0696,Dr. Krishna Sandhu,Orthopedics,Stiffness; Swelling; Deformities,Male
+DR0697,Dr. Deepak Kaur,Orthopedics,Arthritis; Limited mobility; Stiffness; Fractures,Male
+DR0698,Dr. Umesh Dhillon,Orthopedics,Osteoporosis; Ligament tears; Stiffness; Back pain; Chronic pain; Swelling; Limited mobility,Male
+DR0699,Dr. Suresh Chopra,Orthopedics,Stiffness; Chronic pain; Joint pain; Swelling,Male
+DR0700,Dr. Navya Shah,Orthopedics,Swelling; Sports injuries; Back pain,Female
+DR0701,Dr. Vihaan Das,Orthopedics,Sports injuries; Swelling; Ligament tears; Neck pain; Osteoporosis; Deformities,Male
+DR0702,Dr. Ira Paul,Orthopedics,Bone pain; Muscle strains; Neck pain; Sports injuries,Female
+DR0703,Dr. Vinod Sethi,Orthopedics,Joint pain; Back pain; Chronic pain; Limited mobility; Arthritis,Female
+DR0704,Dr. Prakash Bhatia,Orthopedics,Muscle strains; Deformities; Osteoporosis; Joint pain; Chronic pain; Ligament tears; Sports injuries,Male
+DR0705,Dr. Ashok Chandra,Otolaryngology (ENT),Facial pain; Tinnitus; Hoarseness; Sleep apnea,Female
+DR0706,Dr. Ajit Gupta,Otolaryngology (ENT),Balance problems; Nosebleeds; Throat pain; Hoarseness,Female
+DR0707,Dr. Ramesh Grewal,Otolaryngology (ENT),Dizziness; Sinus problems; Throat pain; Balance problems,Female
+DR0708,Dr. Priya Das,Otolaryngology (ENT),Ear pain; Tinnitus; Throat pain; Voice changes,Male
+DR0709,Dr. Avni Mitra,Otolaryngology (ENT),Swallowing difficulties; Sleep apnea; Throat pain; Nasal congestion; Hoarseness; Voice changes; Dizziness,Male
+DR0710,Dr. Zara Prasad,Otolaryngology (ENT),Dizziness; Nasal congestion; Balance problems; Facial pain,Female
+DR0711,Dr. Navya Brar,Otolaryngology (ENT),Hearing loss; Tinnitus; Nosebleeds; Sleep apnea,Female
+DR0712,Dr. Chetan Panicker,Otolaryngology (ENT),Swallowing difficulties; Nasal congestion; Hearing loss,Female
+DR0713,Dr. Myra Panicker,Otolaryngology (ENT),Hearing loss; Throat pain; Sleep apnea; Facial pain; Swallowing difficulties,Male
+DR0714,Dr. Zara Bhatia,Otolaryngology (ENT),Hearing loss; Sinus problems; Dizziness,Female
+DR0715,Dr. Geeta Ghosh,Otolaryngology (ENT),Tinnitus; Sinus problems; Facial pain; Voice changes,Male
+DR0716,Dr. Sunil Bajwa,Otolaryngology (ENT),Swallowing difficulties; Throat pain; Facial pain,Male
+DR0717,Dr. Kavya Sethi,Otolaryngology (ENT),Sleep apnea; Voice changes; Ear pain,Male
+DR0718,Dr. Kavya Grewal,Otolaryngology (ENT),Sleep apnea; Nasal congestion; Voice changes; Dizziness; Throat pain; Hearing loss; Ear pain,Female
+DR0719,Dr. Pranav Singh,Otolaryngology (ENT),Hoarseness; Nasal congestion; Swallowing difficulties; Hearing loss,Female
+DR0720,Dr. Navya Kohli,Otolaryngology (ENT),Tinnitus; Nasal congestion; Voice changes; Sinus problems,Female
+DR0721,Dr. Sunita Krishna,Otolaryngology (ENT),Swallowing difficulties; Sinus problems; Throat pain; Nasal congestion; Balance problems; Dizziness; Facial pain,Male
+DR0722,Dr. Saanvi Mittal,Otolaryngology (ENT),Facial pain; Nasal congestion; Swallowing difficulties; Hearing loss; Tinnitus; Sinus problems; Balance problems,Female
+DR0723,Dr. Kapil Patel,Otolaryngology (ENT),Hearing loss; Nasal congestion; Voice changes; Dizziness; Facial pain; Tinnitus,Female
+DR0724,Dr. Krishna Khanna,Otolaryngology (ENT),Voice changes; Throat pain; Sleep apnea; Nosebleeds; Swallowing difficulties; Tinnitus,Male
+DR0725,Dr. Riya Reddy,Otolaryngology (ENT),Nosebleeds; Facial pain; Dizziness; Balance problems; Hearing loss,Female
+DR0726,Dr. Suresh Jain,Otolaryngology (ENT),Nosebleeds; Swallowing difficulties; Facial pain; Sleep apnea; Voice changes; Sinus problems; Hoarseness,Male
+DR0727,Dr. Anil Menon,Otolaryngology (ENT),Balance problems; Nasal congestion; Hoarseness; Swallowing difficulties; Nosebleeds; Tinnitus,Male
+DR0728,Dr. Sunil Gandhi,Otolaryngology (ENT),Swallowing difficulties; Balance problems; Tinnitus; Voice changes; Nosebleeds,Male
+DR0729,Dr. Pihu Reddy,Otolaryngology (ENT),Sleep apnea; Sinus problems; Throat pain,Male
+DR0730,Dr. Krishna Goel,Otolaryngology (ENT),Dizziness; Nosebleeds; Sinus problems; Balance problems; Facial pain; Voice changes; Hoarseness,Male
+DR0731,Dr. Zara Nair,Otolaryngology (ENT),Dizziness; Tinnitus; Facial pain; Nosebleeds; Sinus problems,Male
+DR0732,Dr. Vedant Bose,Otolaryngology (ENT),Hearing loss; Tinnitus; Nosebleeds; Swallowing difficulties,Female
+DR0733,Dr. Anita Nair,Otolaryngology (ENT),Voice changes; Nosebleeds; Throat pain,Male
+DR0734,Dr. Saanvi Ghosh,Otolaryngology (ENT),Dizziness; Nosebleeds; Swallowing difficulties; Throat pain; Ear pain; Nasal congestion,Male
+DR0735,Dr. Saanvi Gandhi,Otolaryngology (ENT),Tinnitus; Hearing loss; Hoarseness; Voice changes; Dizziness; Nosebleeds,Male
+DR0736,Dr. Lalit Banerjee,Otolaryngology (ENT),Sinus problems; Nosebleeds; Ear pain; Throat pain; Tinnitus,Male
+DR0737,Dr. Prakash Reddy,Pathology,Tissue analysis; Infectious disease diagnosis; Lab abnormalities; Molecular diagnostics; Cancer diagnosis; Cytology results,Female
+DR0738,Dr. Ravi Ghosh,Pathology,Biopsy results; Blood test interpretation; Lab abnormalities; Cancer diagnosis; Genetic testing; Immunohistochemistry,Male
+DR0739,Dr. Saanvi Brar,Pathology,Biopsy results; Molecular diagnostics; Cytology results; Immunohistochemistry; Flow cytometry; Lab abnormalities; Tissue analysis,Female
+DR0740,Dr. Vikash Malhotra,Pathology,Lab abnormalities; Blood test interpretation; Genetic testing; Infectious disease diagnosis; Autopsy findings; Immunohistochemistry,Female
+DR0741,Dr. Sunil Chopra,Pathology,Immunohistochemistry; Infectious disease diagnosis; Flow cytometry; Blood test interpretation; Autopsy findings; Tissue analysis,Female
+DR0742,Dr. Kavi Shah,Pathology,Lab abnormalities; Tissue analysis; Genetic testing; Autopsy findings,Male
+DR0743,Dr. Zara Iyer,Pathology,Tissue analysis; Cancer diagnosis; Genetic testing,Female
+DR0744,Dr. Kiara Nair,Pathology,Molecular diagnostics; Autopsy findings; Blood test interpretation; Infectious disease diagnosis; Lab abnormalities,Female
+DR0745,Dr. Sunita Sandhu,Pathology,Immunohistochemistry; Flow cytometry; Infectious disease diagnosis; Molecular diagnostics; Tissue analysis,Male
+DR0746,Dr. Vikash Kohli,Pathology,Cancer diagnosis; Tissue analysis; Blood test interpretation; Biopsy results; Lab abnormalities; Molecular diagnostics; Genetic testing,Female
+DR0747,Dr. Rajesh Kohli,Pathology,Autopsy findings; Lab abnormalities; Blood test interpretation; Biopsy results,Female
+DR0748,Dr. Aditya Gandhi,Pathology,Blood test interpretation; Genetic testing; Infectious disease diagnosis; Cancer diagnosis; Flow cytometry; Autopsy findings,Male
+DR0749,Dr. Aarav Kohli,Pathology,Genetic testing; Blood test interpretation; Molecular diagnostics; Autopsy findings; Infectious disease diagnosis; Cancer diagnosis; Cytology results,Female
+DR0750,Dr. Prisha Bose,Pathology,Tissue analysis; Lab abnormalities; Cancer diagnosis; Infectious disease diagnosis,Male
+DR0751,Dr. Sunita Mittal,Pathology,Genetic testing; Tissue analysis; Immunohistochemistry; Infectious disease diagnosis,Female
+DR0752,Dr. Diya Mann,Pathology,Flow cytometry; Cancer diagnosis; Genetic testing; Blood test interpretation; Infectious disease diagnosis,Female
+DR0753,Dr. Aadya Sethi,Pathology,Biopsy results; Autopsy findings; Tissue analysis; Immunohistochemistry; Lab abnormalities; Infectious disease diagnosis,Male
+DR0754,Dr. Kavita Gill,Pathology,Cytology results; Flow cytometry; Autopsy findings,Female
+DR0755,Dr. Advait Prasad,Pathology,Lab abnormalities; Cancer diagnosis; Immunohistochemistry; Cytology results; Blood test interpretation; Tissue analysis,Male
+DR0756,Dr. Ashok Mukherjee,Pathology,Cytology results; Infectious disease diagnosis; Genetic testing; Biopsy results,Female
+DR0757,Dr. Rita Goel,Pathology,Immunohistochemistry; Lab abnormalities; Biopsy results; Cytology results; Infectious disease diagnosis,Male
+DR0758,Dr. Dinesh Gupta,Pathology,Lab abnormalities; Cancer diagnosis; Autopsy findings,Female
+DR0759,Dr. Shreya Bindra,Pathology,Tissue analysis; Blood test interpretation; Cancer diagnosis,Female
+DR0760,Dr. Dinesh Kumar,Pathology,Tissue analysis; Genetic testing; Blood test interpretation; Flow cytometry; Molecular diagnostics,Female
+DR0761,Dr. Mahesh Singh,Pathology,Lab abnormalities; Cytology results; Biopsy results; Cancer diagnosis; Immunohistochemistry; Blood test interpretation; Infectious disease diagnosis,Male
+DR0762,Dr. Ramesh Chopra,Pathology,Infectious disease diagnosis; Molecular diagnostics; Flow cytometry,Male
+DR0763,Dr. Lalit Malhotra,Pathology,Genetic testing; Molecular diagnostics; Immunohistochemistry,Male
+DR0764,Dr. Ayaan Kurup,Pathology,Flow cytometry; Cytology results; Immunohistochemistry; Blood test interpretation; Tissue analysis; Autopsy findings; Molecular diagnostics,Female
+DR0765,Dr. Reyansh Grewal,Pathology,Cancer diagnosis; Flow cytometry; Tissue analysis; Genetic testing; Cytology results; Blood test interpretation; Immunohistochemistry,Female
+DR0766,Dr. Rudra Bindra,Pathology,Immunohistochemistry; Infectious disease diagnosis; Autopsy findings; Genetic testing; Cancer diagnosis; Molecular diagnostics,Male
+DR0767,Dr. Aditya Prasad,Pathology,Tissue analysis; Genetic testing; Molecular diagnostics; Cytology results; Cancer diagnosis,Female
+DR0768,Dr. Vedant Prasad,Pathology,Infectious disease diagnosis; Immunohistochemistry; Blood test interpretation; Molecular diagnostics; Flow cytometry; Genetic testing; Cancer diagnosis,Male
+DR0769,Dr. Aarav Sethi,Pediatrics,Fever in children; Vaccination; Feeding problems,Female
+DR0770,Dr. Myra Singh,Pediatrics,Behavioral problems; Skin rashes; Fever in children,Male
+DR0771,Dr. Ayaan Kapoor,Pediatrics,Feeding problems; Growth problems; Sleep problems; Developmental delays; Childhood illnesses; Respiratory infections,Female
+DR0772,Dr. Zara Jain,Pediatrics,Respiratory infections; Ear infections; Feeding problems; Skin rashes,Male
+DR0773,Dr. Tara Bose,Pediatrics,Childhood illnesses; Ear infections; Feeding problems,Male
+DR0774,Dr. Shreya Brar,Pediatrics,Fever in children; Skin rashes; Respiratory infections; Cough in children,Male
+DR0775,Dr. Dinesh Iyer,Pediatrics,Developmental delays; Feeding problems; Sleep problems,Female
+DR0776,Dr. Myra Grewal,Pediatrics,Respiratory infections; Vaccination; Fever in children; Developmental delays,Female
+DR0777,Dr. Reyansh Nambiar,Pediatrics,Feeding problems; Cough in children; Fever in children; Ear infections; Sleep problems; Behavioral problems; Childhood illnesses,Male
+DR0778,Dr. Diya Nair,Pediatrics,Cough in children; Developmental delays; Ear infections; Vaccination; Sleep problems,Male
+DR0779,Dr. Kavi Agarwal,Pediatrics,Childhood illnesses; Feeding problems; Fever in children; Respiratory infections,Female
+DR0780,Dr. Naresh Kaur,Pediatrics,Sleep problems; Fever in children; Growth problems,Female
+DR0781,Dr. Aditya Gupta,Pediatrics,Feeding problems; Fever in children; Ear infections; Cough in children; Vaccination,Male
+DR0782,Dr. Aditya Gandhi,Pediatrics,Developmental delays; Feeding problems; Childhood illnesses; Growth problems; Cough in children,Female
+DR0783,Dr. Vihaan Jain,Pediatrics,Childhood illnesses; Developmental delays; Growth problems; Fever in children; Respiratory infections; Skin rashes,Female
+DR0784,Dr. Mukesh Nambiar,Pediatrics,Feeding problems; Behavioral problems; Cough in children; Vaccination; Ear infections; Respiratory infections,Female
+DR0785,Dr. Myra Kapoor,Pediatrics,Developmental delays; Childhood illnesses; Fever in children; Skin rashes; Vaccination,Male
+DR0786,Dr. Lalita Chandra,Pediatrics,Ear infections; Cough in children; Sleep problems; Skin rashes; Developmental delays; Feeding problems; Fever in children,Male
+DR0787,Dr. Vivaan Mitra,Pediatrics,Growth problems; Skin rashes; Behavioral problems; Feeding problems,Female
+DR0788,Dr. Anika Sidhu,Pediatrics,Ear infections; Skin rashes; Vaccination; Sleep problems,Female
+DR0789,Dr. Advait Jain,Pediatrics,Sleep problems; Cough in children; Skin rashes; Ear infections; Growth problems; Childhood illnesses,Female
+DR0790,Dr. Diya Gill,Pediatrics,Skin rashes; Cough in children; Developmental delays; Fever in children,Female
+DR0791,Dr. Fatima Bansal,Pediatrics,Behavioral problems; Sleep problems; Respiratory infections,Male
+DR0792,Dr. Arjun Gupta,Pediatrics,Developmental delays; Cough in children; Behavioral problems; Respiratory infections; Skin rashes; Sleep problems; Feeding problems,Female
+DR0793,Dr. Prisha Malhotra,Pediatrics,Cough in children; Childhood illnesses; Sleep problems; Feeding problems; Skin rashes; Ear infections; Respiratory infections,Female
+DR0794,Dr. Mamta Ghosh,Pediatrics,Fever in children; Feeding problems; Cough in children; Growth problems; Childhood illnesses,Male
+DR0795,Dr. Suresh Sharma,Pediatrics,Childhood illnesses; Feeding problems; Growth problems; Fever in children,Female
+DR0796,Dr. Chetan Goel,Pediatrics,Behavioral problems; Developmental delays; Feeding problems; Sleep problems,Male
+DR0797,Dr. Ashok Pillai,Pediatrics,Childhood illnesses; Skin rashes; Developmental delays; Fever in children; Sleep problems; Behavioral problems; Cough in children,Female
+DR0798,Dr. Shreya Kaur,Pediatrics,Feeding problems; Fever in children; Behavioral problems; Vaccination,Female
+DR0799,Dr. Mamta Singhal,Pediatrics,Growth problems; Feeding problems; Childhood illnesses; Fever in children,Male
+DR0800,Dr. Mukesh Mann,Pediatrics,Vaccination; Behavioral problems; Growth problems; Feeding problems; Childhood illnesses,Male
+DR0801,Dr. Krishna Varma,Plastic Surgery,Cleft lip/palate; Cosmetic concerns; Birth defects; Trauma reconstruction; Breast reconstruction; Hand injuries; Skin cancer reconstruction,Female
+DR0802,Dr. Lalit Iyer,Plastic Surgery,Cleft lip/palate; Facial deformities; Reconstructive needs; Trauma reconstruction; Birth defects; Hand injuries,Female
+DR0803,Dr. Rohit Malhotra,Plastic Surgery,Facial deformities; Cleft lip/palate; Breast reconstruction; Body contouring; Trauma reconstruction; Aesthetic enhancement; Reconstructive needs,Female
+DR0804,Dr. Vinod Mitra,Plastic Surgery,Trauma reconstruction; Facial deformities; Cleft lip/palate; Aesthetic enhancement,Male
+DR0805,Dr. Kabir Verma,Plastic Surgery,Hand injuries; Facial deformities; Burn injuries; Aesthetic enhancement,Female
+DR0806,Dr. Chetan Bansal,Plastic Surgery,Breast reconstruction; Hand injuries; Body contouring,Female
+DR0807,Dr. Lalit Sharma,Plastic Surgery,Aesthetic enhancement; Body contouring; Cosmetic concerns; Birth defects; Breast reconstruction; Skin cancer reconstruction,Male
+DR0808,Dr. Amit Menon,Plastic Surgery,Birth defects; Reconstructive needs; Facial deformities; Skin cancer reconstruction; Cosmetic concerns,Female
+DR0809,Dr. Umesh Sethi,Plastic Surgery,Cleft lip/palate; Hand injuries; Reconstructive needs; Skin cancer reconstruction,Female
+DR0810,Dr. Rita Mitra,Plastic Surgery,Burn injuries; Cleft lip/palate; Birth defects; Skin cancer reconstruction,Female
+DR0811,Dr. Mahesh Sethi,Plastic Surgery,Skin cancer reconstruction; Burn injuries; Birth defects; Hand injuries; Cosmetic concerns; Reconstructive needs; Body contouring,Male
+DR0812,Dr. Mukesh Sen,Plastic Surgery,Facial deformities; Body contouring; Aesthetic enhancement; Breast reconstruction; Burn injuries; Reconstructive needs,Male
+DR0813,Dr. Ananya Varma,Plastic Surgery,Skin cancer reconstruction; Body contouring; Burn injuries,Female
+DR0814,Dr. Ananya Panicker,Plastic Surgery,Aesthetic enhancement; Facial deformities; Reconstructive needs; Hand injuries; Trauma reconstruction,Female
+DR0815,Dr. Rita Agarwal,Plastic Surgery,Skin cancer reconstruction; Aesthetic enhancement; Cosmetic concerns; Birth defects,Female
+DR0816,Dr. Ajit Agarwal,Plastic Surgery,Breast reconstruction; Skin cancer reconstruction; Burn injuries; Reconstructive needs; Hand injuries,Male
+DR0817,Dr. Suresh Arora,Plastic Surgery,Reconstructive needs; Body contouring; Breast reconstruction; Trauma reconstruction,Female
+DR0818,Dr. Vinod Panicker,Plastic Surgery,Birth defects; Aesthetic enhancement; Facial deformities; Reconstructive needs; Breast reconstruction,Female
+DR0819,Dr. Rajesh Panicker,Plastic Surgery,Aesthetic enhancement; Burn injuries; Breast reconstruction; Hand injuries; Facial deformities,Male
+DR0820,Dr. Saanvi Arora,Plastic Surgery,Hand injuries; Breast reconstruction; Skin cancer reconstruction; Burn injuries; Cleft lip/palate; Cosmetic concerns,Male
+DR0821,Dr. Pari Arora,Plastic Surgery,Reconstructive needs; Skin cancer reconstruction; Aesthetic enhancement; Breast reconstruction; Cosmetic concerns; Trauma reconstruction,Female
+DR0822,Dr. Rita Patel,Plastic Surgery,Cleft lip/palate; Body contouring; Facial deformities; Cosmetic concerns; Birth defects; Breast reconstruction; Burn injuries,Female
+DR0823,Dr. Anil Goel,Plastic Surgery,Breast reconstruction; Hand injuries; Facial deformities; Reconstructive needs; Cleft lip/palate; Cosmetic concerns; Aesthetic enhancement,Female
+DR0824,Dr. Ganesh Modi,Plastic Surgery,Birth defects; Cleft lip/palate; Hand injuries,Male
+DR0825,Dr. Rahul Brar,Plastic Surgery,Hand injuries; Birth defects; Burn injuries,Female
+DR0826,Dr. Tara Singh,Plastic Surgery,Body contouring; Trauma reconstruction; Cleft lip/palate; Facial deformities; Cosmetic concerns; Skin cancer reconstruction; Hand injuries,Female
+DR0827,Dr. Zara Kurup,Plastic Surgery,Birth defects; Trauma reconstruction; Breast reconstruction; Skin cancer reconstruction,Female
+DR0828,Dr. Sita Mittal,Plastic Surgery,Facial deformities; Cleft lip/palate; Skin cancer reconstruction,Female
+DR0829,Dr. Anil Malhotra,Plastic Surgery,Hand injuries; Birth defects; Body contouring; Facial deformities; Trauma reconstruction; Cleft lip/palate; Reconstructive needs,Female
+DR0830,Dr. Riya Shah,Plastic Surgery,Reconstructive needs; Trauma reconstruction; Body contouring; Skin cancer reconstruction,Female
+DR0831,Dr. Atharv Singh,Plastic Surgery,Burn injuries; Breast reconstruction; Facial deformities; Cleft lip/palate; Birth defects,Male
+DR0832,Dr. Saanvi Chopra,Plastic Surgery,Cleft lip/palate; Body contouring; Reconstructive needs,Male
+DR0833,Dr. Kavya Bajwa,Psychiatry,ADHD; Bipolar disorder; Personality disorders,Male
+DR0834,Dr. Dinesh Prasad,Psychiatry,Personality disorders; Anxiety; PTSD; Bipolar disorder; Sleep disorders; Panic attacks; Schizophrenia,Male
+DR0835,Dr. Naresh Nair,Psychiatry,PTSD; Mood swings; Anxiety; Personality disorders; Sleep disorders; Schizophrenia; Bipolar disorder,Male
+DR0836,Dr. Ramesh Arora,Psychiatry,ADHD; Mood swings; Anxiety,Male
+DR0837,Dr. Kavi Chatterjee,Psychiatry,Mood swings; Personality disorders; Anxiety,Female
+DR0838,Dr. Savita Panicker,Psychiatry,Anxiety; PTSD; OCD; Bipolar disorder,Female
+DR0839,Dr. Ashok Khanna,Psychiatry,Substance abuse; Depression; Mood swings; Panic attacks,Female
+DR0840,Dr. Pari Mittal,Psychiatry,Personality disorders; Anxiety; Eating disorders,Male
+DR0841,Dr. Riya Saha,Psychiatry,PTSD; Mood swings; Eating disorders; Bipolar disorder; Anxiety; Personality disorders; Schizophrenia,Male
+DR0842,Dr. Umesh Chatterjee,Psychiatry,ADHD; Anxiety; Depression; Eating disorders; Panic attacks; Suicidal thoughts,Female
+DR0843,Dr. Vivaan Krishna,Psychiatry,Schizophrenia; Suicidal thoughts; Anxiety; Depression; Eating disorders; Mood swings,Male
+DR0844,Dr. Dinesh Bhatia,Psychiatry,Eating disorders; PTSD; Bipolar disorder; Anxiety; Sleep disorders,Male
+DR0845,Dr. Aadhya Reddy,Psychiatry,Depression; ADHD; Mood swings; Sleep disorders; OCD; Substance abuse,Female
+DR0846,Dr. Sara Jain,Psychiatry,PTSD; Bipolar disorder; Sleep disorders; Mood swings; Substance abuse; OCD; ADHD,Female
+DR0847,Dr. Rajesh Sen,Psychiatry,Anxiety; Eating disorders; Personality disorders; OCD; Mood swings; Panic attacks,Male
+DR0848,Dr. Prisha Grewal,Psychiatry,Suicidal thoughts; Schizophrenia; Sleep disorders; Eating disorders; PTSD; Anxiety; Panic attacks,Female
+DR0849,Dr. Ritesh Varma,Psychiatry,Suicidal thoughts; Personality disorders; OCD; Panic attacks; Sleep disorders; Anxiety; Mood swings,Female
+DR0850,Dr. Naresh Nambiar,Psychiatry,Suicidal thoughts; ADHD; Bipolar disorder; Anxiety; Personality disorders,Female
+DR0851,Dr. Chetan Shah,Psychiatry,PTSD; ADHD; Anxiety,Male
+DR0852,Dr. Amit Patel,Psychiatry,Substance abuse; PTSD; Panic attacks; Mood swings,Female
+DR0853,Dr. Anita Menon,Psychiatry,Bipolar disorder; ADHD; Panic attacks,Female
+DR0854,Dr. Prakash Pillai,Psychiatry,Suicidal thoughts; Anxiety; OCD,Female
+DR0855,Dr. Anita Kaur,Psychiatry,Sleep disorders; Anxiety; Bipolar disorder; OCD,Male
+DR0856,Dr. Ananya Dutta,Psychiatry,Anxiety; Substance abuse; OCD; Panic attacks; Schizophrenia; Eating disorders; ADHD,Female
+DR0857,Dr. Sunita Nambiar,Psychiatry,Eating disorders; Bipolar disorder; Substance abuse; Sleep disorders; OCD,Male
+DR0858,Dr. Vihaan Jain,Psychiatry,Anxiety; Suicidal thoughts; ADHD; Depression; Sleep disorders; Substance abuse; Mood swings,Female
+DR0859,Dr. Shreya Dutta,Psychiatry,Eating disorders; Schizophrenia; Bipolar disorder,Male
+DR0860,Dr. Inaya Mitra,Psychiatry,Eating disorders; Suicidal thoughts; OCD; ADHD,Male
+DR0861,Dr. Prakash Mehta,Psychiatry,Schizophrenia; Bipolar disorder; Sleep disorders,Male
+DR0862,Dr. Sunil Reddy,Psychiatry,Eating disorders; PTSD; Personality disorders,Male
+DR0863,Dr. Kavita Chandra,Psychiatry,Panic attacks; Schizophrenia; Suicidal thoughts; Mood swings,Female
+DR0864,Dr. Pranav Kurup,Psychiatry,Depression; Substance abuse; Suicidal thoughts; Personality disorders; Sleep disorders; Schizophrenia; Bipolar disorder,Female
+DR0865,Dr. Ayaan Khanna,Pulmonology,Lung infections; Chest pain; COPD; Shortness of breath; Asthma; Sleep apnea; Pneumonia,Male
+DR0866,Dr. Sumit Sidhu,Pulmonology,Pneumonia; Tuberculosis; Chronic cough; Wheezing; Shortness of breath; Interstitial lung disease; COPD,Male
+DR0867,Dr. Sumit Banerjee,Pulmonology,Lung infections; Bronchitis; Asthma; Chronic cough; COPD; Interstitial lung disease,Male
+DR0868,Dr. Sita Kaur,Pulmonology,Shortness of breath; Pulmonary embolism; Lung cancer; Chest pain; Pneumonia; Chronic cough; Tuberculosis,Female
+DR0869,Dr. Lalit Mittal,Pulmonology,Interstitial lung disease; Sleep apnea; COPD,Male
+DR0870,Dr. Zara Chandra,Pulmonology,Lung cancer; Tuberculosis; Chronic cough; COPD,Male
+DR0871,Dr. Riya Iyer,Pulmonology,Bronchitis; Sleep apnea; Wheezing; Chest pain,Female
+DR0872,Dr. Sita Dhillon,Pulmonology,Lung cancer; Wheezing; Pneumonia; Chronic cough; COPD; Shortness of breath; Bronchitis,Male
+DR0873,Dr. Anika Malhotra,Pulmonology,Interstitial lung disease; Tuberculosis; COPD,Female
+DR0874,Dr. Priya Bindra,Pulmonology,Tuberculosis; Pneumonia; Asthma; Lung cancer; Chest pain; Wheezing; Shortness of breath,Female
+DR0875,Dr. Aadhya Krishna,Pulmonology,Tuberculosis; Pneumonia; Lung infections; Chronic cough; Wheezing,Female
+DR0876,Dr. Deepak Gupta,Pulmonology,Lung cancer; Asthma; Chronic cough; Lung infections; Tuberculosis,Female
+DR0877,Dr. Ritesh Mukherjee,Pulmonology,Pneumonia; Asthma; Shortness of breath; Bronchitis; Lung infections; Chronic cough,Female
+DR0878,Dr. Aadya Gandhi,Pulmonology,Pneumonia; Chest pain; Lung infections; Chronic cough,Female
+DR0879,Dr. Aditya Patel,Pulmonology,Lung cancer; Pneumonia; Sleep apnea,Female
+DR0880,Dr. Pari Kurup,Pulmonology,Interstitial lung disease; Chest pain; Lung cancer,Female
+DR0881,Dr. Kiara Mehta,Pulmonology,Asthma; Interstitial lung disease; Chest pain; Lung cancer,Male
+DR0882,Dr. Sita Goel,Pulmonology,COPD; Sleep apnea; Chronic cough; Chest pain; Asthma,Female
+DR0883,Dr. Mohit Arora,Pulmonology,Lung cancer; COPD; Sleep apnea; Chest pain; Interstitial lung disease,Male
+DR0884,Dr. Mamta Khanna,Pulmonology,Wheezing; Sleep apnea; Chronic cough; Pulmonary embolism; Pneumonia; Lung infections; COPD,Male
+DR0885,Dr. Aarav Verma,Pulmonology,Chronic cough; Sleep apnea; Shortness of breath,Male
+DR0886,Dr. Anita Grewal,Pulmonology,Pulmonary embolism; Asthma; Chronic cough; Interstitial lung disease; Wheezing,Female
+DR0887,Dr. Ritesh Kapoor,Pulmonology,Wheezing; Chest pain; Asthma; Lung infections; Pulmonary embolism,Female
+DR0888,Dr. Ira Dutta,Pulmonology,Pulmonary embolism; Sleep apnea; Bronchitis; COPD; Lung cancer; Interstitial lung disease; Wheezing,Female
+DR0889,Dr. Manoj Modi,Pulmonology,Sleep apnea; Chronic cough; Pulmonary embolism; Tuberculosis; Lung cancer; Bronchitis,Female
+DR0890,Dr. Anita Chandra,Pulmonology,Sleep apnea; Pulmonary embolism; Shortness of breath; Pneumonia; COPD,Male
+DR0891,Dr. Aadya Gill,Pulmonology,Wheezing; Bronchitis; Sleep apnea; Asthma; Pulmonary embolism,Female
+DR0892,Dr. Kavya Sidhu,Pulmonology,COPD; Lung infections; Bronchitis; Pulmonary embolism; Shortness of breath; Chronic cough,Female
+DR0893,Dr. Pihu Arora,Pulmonology,Pneumonia; Tuberculosis; Interstitial lung disease; Shortness of breath; Sleep apnea,Female
+DR0894,Dr. Fatima Patel,Pulmonology,Bronchitis; COPD; Chronic cough; Asthma; Chest pain,Female
+DR0895,Dr. Vikash Bose,Pulmonology,Lung infections; Sleep apnea; Bronchitis; COPD; Tuberculosis,Female
+DR0896,Dr. Sara Singhal,Pulmonology,Asthma; Sleep apnea; Chest pain; Lung cancer; Tuberculosis; Interstitial lung disease,Male
+DR0897,Dr. Anita Nair,Radiology,MRI findings; Ultrasound results; Imaging interpretation; Nuclear medicine studies; Interventional procedures; CT scan results; Biopsy guidance,Female
+DR0898,Dr. Zara Sandhu,Radiology,Imaging interpretation; Biopsy guidance; Nuclear medicine studies,Male
+DR0899,Dr. Tara Malhotra,Radiology,Interventional procedures; Nuclear medicine studies; X-ray abnormalities; CT scan results; Biopsy guidance,Male
+DR0900,Dr. Ira Saha,Radiology,Ultrasound results; Diagnostic imaging; Imaging interpretation; Nuclear medicine studies; Mammography screening; MRI findings; X-ray abnormalities,Female
+DR0901,Dr. Kiara Pillai,Radiology,Biopsy guidance; Nuclear medicine studies; Ultrasound results; Diagnostic imaging; X-ray abnormalities; Interventional procedures; Imaging interpretation,Female
+DR0902,Dr. Aryan Sharma,Radiology,Diagnostic imaging; Imaging interpretation; X-ray abnormalities,Male
+DR0903,Dr. Ajit Dhillon,Radiology,Imaging interpretation; CT scan results; Diagnostic imaging; MRI findings; Ultrasound results; X-ray abnormalities,Male
+DR0904,Dr. Mukesh Brar,Radiology,Biopsy guidance; Mammography screening; Diagnostic imaging; Nuclear medicine studies; Ultrasound results,Male
+DR0905,Dr. Sumit Krishna,Radiology,Diagnostic imaging; X-ray abnormalities; CT scan results; MRI findings; Imaging interpretation; Biopsy guidance; Interventional procedures,Female
+DR0906,Dr. Suresh Bansal,Radiology,Mammography screening; CT scan results; Ultrasound results; Biopsy guidance; MRI findings,Male
+DR0907,Dr. Amit Arora,Radiology,Ultrasound results; Imaging interpretation; Nuclear medicine studies; CT scan results,Female
+DR0908,Dr. Amit Bajwa,Radiology,CT scan results; Biopsy guidance; Imaging interpretation,Female
+DR0909,Dr. Ira Bindra,Radiology,X-ray abnormalities; Biopsy guidance; Nuclear medicine studies; MRI findings; Diagnostic imaging; Mammography screening; Ultrasound results,Male
+DR0910,Dr. Dinesh Sidhu,Radiology,MRI findings; CT scan results; Diagnostic imaging; Interventional procedures; X-ray abnormalities; Ultrasound results; Imaging interpretation,Female
+DR0911,Dr. Sita Agarwal,Radiology,Nuclear medicine studies; Ultrasound results; Mammography screening; Imaging interpretation; Diagnostic imaging,Female
+DR0912,Dr. Savita Chandra,Radiology,Imaging interpretation; MRI findings; Interventional procedures; Biopsy guidance; Nuclear medicine studies; CT scan results,Male
+DR0913,Dr. Zara Arora,Radiology,Mammography screening; CT scan results; MRI findings; Diagnostic imaging; Biopsy guidance; Interventional procedures; Imaging interpretation,Female
+DR0914,Dr. Saanvi Nair,Radiology,X-ray abnormalities; Nuclear medicine studies; Diagnostic imaging; Ultrasound results; MRI findings,Male
+DR0915,Dr. Pari Patel,Radiology,Mammography screening; Interventional procedures; X-ray abnormalities; MRI findings,Male
+DR0916,Dr. Krishna Sen,Radiology,MRI findings; Imaging interpretation; Diagnostic imaging; Interventional procedures; Nuclear medicine studies; X-ray abnormalities,Male
+DR0917,Dr. Kavita Chopra,Radiology,CT scan results; Diagnostic imaging; Ultrasound results; Imaging interpretation; X-ray abnormalities,Male
+DR0918,Dr. Ira Agarwal,Radiology,Diagnostic imaging; CT scan results; X-ray abnormalities; Biopsy guidance; Imaging interpretation,Male
+DR0919,Dr. Ganesh Khanna,Radiology,Ultrasound results; MRI findings; Diagnostic imaging,Male
+DR0920,Dr. Sita Sharma,Radiology,Diagnostic imaging; Biopsy guidance; CT scan results; Nuclear medicine studies; Mammography screening; MRI findings,Male
+DR0921,Dr. Shaurya Ghosh,Radiology,Diagnostic imaging; Interventional procedures; Ultrasound results; Imaging interpretation; CT scan results; Nuclear medicine studies,Female
+DR0922,Dr. Sai Modi,Radiology,X-ray abnormalities; MRI findings; Interventional procedures; Nuclear medicine studies; CT scan results,Male
+DR0923,Dr. Advait Gupta,Radiology,Biopsy guidance; Nuclear medicine studies; Diagnostic imaging; MRI findings; X-ray abnormalities,Male
+DR0924,Dr. Sita Bajwa,Radiology,Mammography screening; MRI findings; X-ray abnormalities,Male
+DR0925,Dr. Sunita Kurup,Radiology,MRI findings; Biopsy guidance; CT scan results; Nuclear medicine studies; Imaging interpretation,Male
+DR0926,Dr. Inaya Mehta,Radiology,Nuclear medicine studies; Interventional procedures; Imaging interpretation; Mammography screening; Ultrasound results; X-ray abnormalities; Diagnostic imaging,Male
+DR0927,Dr. Diya Khanna,Radiology,Interventional procedures; Nuclear medicine studies; Ultrasound results; Mammography screening; Imaging interpretation; Biopsy guidance; MRI findings,Female
+DR0928,Dr. Ritesh Brar,Radiology,Nuclear medicine studies; Imaging interpretation; MRI findings; Mammography screening; Diagnostic imaging; CT scan results,Male
+DR0929,Dr. Myra Bajwa,Rheumatology,Kidney problems; Lupus; Swelling; Stiffness; Gout; Eye problems,Male
+DR0930,Dr. Tara Bose,Rheumatology,Autoimmune disorders; Rheumatoid arthritis; Muscle pain; Arthritis,Female
+DR0931,Dr. Rita Chandra,Rheumatology,Muscle pain; Fatigue; Autoimmune disorders; Eye problems,Male
+DR0932,Dr. Diya Chandra,Rheumatology,Lupus; Kidney problems; Osteoarthritis; Autoimmune disorders; Skin rashes; Gout,Male
+DR0933,Dr. Ira Grewal,Rheumatology,Kidney problems; Gout; Autoimmune disorders,Male
+DR0934,Dr. Mamta Das,Rheumatology,Arthritis; Autoimmune disorders; Kidney problems,Female
+DR0935,Dr. Shreya Bindra,Rheumatology,Fatigue; Stiffness; Osteoarthritis; Fibromyalgia; Arthritis; Lupus; Joint pain,Male
+DR0936,Dr. Prakash Varma,Rheumatology,Stiffness; Skin rashes; Muscle pain; Rheumatoid arthritis; Gout,Female
+DR0937,Dr. Shaurya Paul,Rheumatology,Eye problems; Osteoarthritis; Joint pain; Fatigue; Skin rashes; Stiffness; Fibromyalgia,Male
+DR0938,Dr. Vivaan Sidhu,Rheumatology,Kidney problems; Gout; Autoimmune disorders; Fibromyalgia; Eye problems; Joint pain; Stiffness,Female
+DR0939,Dr. Rahul Bhatia,Rheumatology,Skin rashes; Autoimmune disorders; Fatigue; Arthritis; Eye problems; Gout,Female
+DR0940,Dr. Geeta Patel,Rheumatology,Muscle pain; Swelling; Lupus; Kidney problems; Skin rashes; Arthritis,Female
+DR0941,Dr. Aditya Kohli,Rheumatology,Kidney problems; Osteoarthritis; Autoimmune disorders; Muscle pain; Gout; Arthritis; Swelling,Female
+DR0942,Dr. Ravi Prasad,Rheumatology,Stiffness; Lupus; Swelling; Arthritis,Male
+DR0943,Dr. Arjun Ghosh,Rheumatology,Gout; Swelling; Arthritis; Fibromyalgia; Stiffness,Female
+DR0944,Dr. Diya Chopra,Rheumatology,Kidney problems; Stiffness; Swelling; Rheumatoid arthritis; Gout,Female
+DR0945,Dr. Pari Bansal,Rheumatology,Muscle pain; Rheumatoid arthritis; Arthritis; Fibromyalgia; Stiffness,Male
+DR0946,Dr. Kavi Kohli,Rheumatology,Autoimmune disorders; Skin rashes; Lupus; Eye problems,Male
+DR0947,Dr. Priya Mukherjee,Rheumatology,Rheumatoid arthritis; Joint pain; Muscle pain,Female
+DR0948,Dr. Amit Agarwal,Rheumatology,Skin rashes; Rheumatoid arthritis; Joint pain; Eye problems; Fatigue,Female
+DR0949,Dr. Prisha Pillai,Rheumatology,Arthritis; Fatigue; Autoimmune disorders; Swelling,Female
+DR0950,Dr. Pavan Das,Rheumatology,Osteoarthritis; Skin rashes; Fatigue; Joint pain; Fibromyalgia; Arthritis; Lupus,Female
+DR0951,Dr. Saanvi Varma,Rheumatology,Muscle pain; Fibromyalgia; Stiffness; Rheumatoid arthritis; Eye problems,Female
+DR0952,Dr. Ritesh Paul,Rheumatology,Eye problems; Muscle pain; Autoimmune disorders; Swelling,Female
+DR0953,Dr. Sunil Dutta,Rheumatology,Swelling; Osteoarthritis; Lupus; Eye problems; Arthritis; Kidney problems; Stiffness,Male
+DR0954,Dr. Geeta Kaur,Rheumatology,Skin rashes; Lupus; Eye problems; Rheumatoid arthritis; Fibromyalgia; Kidney problems,Male
+DR0955,Dr. Pihu Menon,Rheumatology,Swelling; Lupus; Fibromyalgia; Arthritis; Autoimmune disorders,Female
+DR0956,Dr. Arjun Mittal,Rheumatology,Skin rashes; Muscle pain; Eye problems; Fatigue,Female
+DR0957,Dr. Pavan Dhillon,Rheumatology,Lupus; Eye problems; Osteoarthritis; Muscle pain,Male
+DR0958,Dr. Kavya Bindra,Rheumatology,Lupus; Muscle pain; Kidney problems; Arthritis; Stiffness; Eye problems; Gout,Female
+DR0959,Dr. Naresh Bose,Rheumatology,Lupus; Muscle pain; Arthritis; Fatigue; Kidney problems,Female
+DR0960,Dr. Rohit Agarwal,Rheumatology,Lupus; Swelling; Arthritis; Skin rashes; Muscle pain; Joint pain,Female
+DR0961,Dr. Fatima Kapoor,Sports Medicine,Performance optimization; Sports injuries; Exercise prescription; Concussions; Joint pain; Injury prevention,Male
+DR0962,Dr. Shaurya Sethi,Sports Medicine,Rehabilitation; Concussions; Injury prevention; Ligament injuries; Tendon injuries; Muscle strains,Male
+DR0963,Dr. Chetan Ghosh,Sports Medicine,Rehabilitation; Tendon injuries; Exercise prescription; Fractures; Injury prevention; Sports injuries,Male
+DR0964,Dr. Rita Prasad,Sports Medicine,Overuse injuries; Muscle strains; Joint pain; Performance optimization,Female
+DR0965,Dr. Chetan Reddy,Sports Medicine,Injury prevention; Tendon injuries; Exercise prescription,Female
+DR0966,Dr. Anika Mukherjee,Sports Medicine,Joint pain; Muscle strains; Performance optimization,Male
+DR0967,Dr. Advait Singhal,Sports Medicine,Muscle strains; Fractures; Ligament injuries,Female
+DR0968,Dr. Kapil Kaur,Sports Medicine,Fractures; Concussions; Ligament injuries,Female
+DR0969,Dr. Arjun Gandhi,Sports Medicine,Overuse injuries; Performance optimization; Ligament injuries; Tendon injuries; Joint pain,Male
+DR0970,Dr. Vedant Paul,Sports Medicine,Sports injuries; Joint pain; Rehabilitation; Muscle strains; Performance optimization,Female
+DR0971,Dr. Mukesh Malhotra,Sports Medicine,Injury prevention; Exercise prescription; Performance optimization; Concussions; Rehabilitation,Female
+DR0972,Dr. Naresh Mann,Sports Medicine,Sports injuries; Exercise prescription; Injury prevention; Joint pain; Tendon injuries,Female
+DR0973,Dr. Rudra Malhotra,Sports Medicine,Sports injuries; Tendon injuries; Exercise prescription; Concussions; Joint pain; Performance optimization,Female
+DR0974,Dr. Ganesh Nair,Sports Medicine,Fractures; Tendon injuries; Exercise prescription,Male
+DR0975,Dr. Sai Rao,Sports Medicine,Performance optimization; Fractures; Joint pain; Injury prevention,Male
+DR0976,Dr. Ajit Kaur,Sports Medicine,Rehabilitation; Ligament injuries; Injury prevention; Muscle strains; Concussions; Performance optimization; Exercise prescription,Male
+DR0977,Dr. Kabir Kohli,Sports Medicine,Joint pain; Exercise prescription; Rehabilitation; Sports injuries; Performance optimization; Muscle strains; Fractures,Female
+DR0978,Dr. Saanvi Kaur,Sports Medicine,Overuse injuries; Concussions; Sports injuries; Exercise prescription; Tendon injuries; Muscle strains,Male
+DR0979,Dr. Sita Gupta,Sports Medicine,Joint pain; Injury prevention; Tendon injuries; Ligament injuries; Concussions; Performance optimization; Sports injuries,Male
+DR0980,Dr. Navya Kapoor,Sports Medicine,Tendon injuries; Injury prevention; Muscle strains,Female
+DR0981,Dr. Suresh Bansal,Sports Medicine,Overuse injuries; Fractures; Exercise prescription; Concussions; Ligament injuries,Female
+DR0982,Dr. Shaurya Grewal,Sports Medicine,Rehabilitation; Exercise prescription; Performance optimization; Overuse injuries,Male
+DR0983,Dr. Tara Bose,Sports Medicine,Exercise prescription; Joint pain; Concussions; Performance optimization; Rehabilitation,Male
+DR0984,Dr. Ishaan Rao,Sports Medicine,Sports injuries; Concussions; Performance optimization; Fractures; Rehabilitation,Female
+DR0985,Dr. Anil Kapoor,Sports Medicine,Overuse injuries; Joint pain; Fractures; Ligament injuries; Injury prevention,Male
+DR0986,Dr. Mahesh Chatterjee,Sports Medicine,Performance optimization; Exercise prescription; Fractures; Rehabilitation,Male
+DR0987,Dr. Rahul Brar,Sports Medicine,Rehabilitation; Ligament injuries; Muscle strains,Male
+DR0988,Dr. Anita Mehta,Sports Medicine,Tendon injuries; Overuse injuries; Injury prevention; Joint pain; Fractures,Male
+DR0989,Dr. Prakash Chandra,Sports Medicine,Performance optimization; Tendon injuries; Sports injuries; Injury prevention; Overuse injuries; Ligament injuries; Muscle strains,Male
+DR0990,Dr. Rahul Mehta,Sports Medicine,Performance optimization; Overuse injuries; Joint pain; Fractures; Concussions; Rehabilitation,Male
+DR0991,Dr. Mohit Nambiar,Sports Medicine,Tendon injuries; Sports injuries; Exercise prescription; Injury prevention,Male
+DR0992,Dr. Riya Kapoor,Sports Medicine,Performance optimization; Injury prevention; Concussions; Fractures; Overuse injuries; Tendon injuries,Female
+DR0993,Dr. Mukesh Malhotra,Urology,Erectile dysfunction; Testicular pain; Urinary problems; Incontinence,Male
+DR0994,Dr. Rita Banerjee,Urology,Urinary tract infections; Testicular pain; Frequent urination; Incontinence,Male
+DR0995,Dr. Vinod Grewal,Urology,Infertility; Painful urination; Kidney stones; Prostate problems; Erectile dysfunction,Male
+DR0996,Dr. Kavi Sharma,Urology,Kidney stones; Infertility; Painful urination; Urinary tract infections,Male
+DR0997,Dr. Ritesh Rao,Urology,Incontinence; Urinary tract infections; Frequent urination,Male
+DR0998,Dr. Kiara Jain,Urology,Erectile dysfunction; Testicular pain; Bladder problems,Male
+DR0999,Dr. Aarav Rao,Urology,Painful urination; Frequent urination; Urinary problems,Female
+DR1000,Dr. Mahesh Rao,Urology,Infertility; Testicular pain; Urinary tract infections; Painful urination; Bladder problems,Female
+DR1001,Dr. Ritesh Gandhi,Urology,Painful urination; Urinary problems; Frequent urination,Male
+DR1002,Dr. Inaya Bose,Urology,Testicular pain; Painful urination; Incontinence,Male
+DR1003,Dr. Aditya Sandhu,Urology,Blood in urine; Kidney stones; Erectile dysfunction; Urinary tract infections; Frequent urination,Female
+DR1004,Dr. Inaya Shah,Urology,Painful urination; Urinary problems; Kidney stones; Erectile dysfunction,Male
+DR1005,Dr. Naresh Panicker,Urology,Bladder problems; Frequent urination; Prostate problems,Female
+DR1006,Dr. Avni Malhotra,Urology,Prostate problems; Incontinence; Urinary problems; Bladder problems; Frequent urination; Blood in urine; Urinary tract infections,Female
+DR1007,Dr. Rahul Ghosh,Urology,Urinary problems; Kidney stones; Prostate problems; Blood in urine; Incontinence; Urinary tract infections,Male
+DR1008,Dr. Diya Singhal,Urology,Infertility; Urinary tract infections; Testicular pain; Incontinence,Male
+DR1009,Dr. Amit Bindra,Urology,Bladder problems; Infertility; Prostate problems; Frequent urination,Male
+DR1010,Dr. Lalit Mittal,Urology,Infertility; Painful urination; Kidney stones,Male
+DR1011,Dr. Rita Bajwa,Urology,Incontinence; Kidney stones; Urinary problems; Bladder problems; Urinary tract infections; Blood in urine,Male
+DR1012,Dr. Ajit Goel,Urology,Incontinence; Infertility; Prostate problems; Bladder problems; Blood in urine; Urinary tract infections; Urinary problems,Male
+DR1013,Dr. Saanvi Kaur,Urology,Bladder problems; Blood in urine; Frequent urination; Kidney stones; Infertility,Female
+DR1014,Dr. Avni Shah,Urology,Kidney stones; Painful urination; Erectile dysfunction,Male
+DR1015,Dr. Pavan Chopra,Urology,Urinary problems; Urinary tract infections; Blood in urine; Painful urination; Erectile dysfunction,Male
+DR1016,Dr. Vivaan Iyer,Urology,Urinary tract infections; Blood in urine; Incontinence; Painful urination; Bladder problems,Female
+DR1017,Dr. Reyansh Brar,Urology,Painful urination; Urinary tract infections; Erectile dysfunction; Urinary problems; Kidney stones; Prostate problems,Female
+DR1018,Dr. Prakash Gill,Urology,Urinary tract infections; Urinary problems; Infertility; Testicular pain; Prostate problems; Kidney stones; Frequent urination,Female
+DR1019,Dr. Prakash Panicker,Urology,Blood in urine; Painful urination; Incontinence,Male
+DR1020,Dr. Lalita Sharma,Urology,Urinary tract infections; Blood in urine; Frequent urination; Painful urination; Bladder problems,Female
+DR1021,Dr. Tara Menon,Urology,Painful urination; Kidney stones; Frequent urination; Urinary problems; Erectile dysfunction,Male
+DR1022,Dr. Vivaan Kapoor,Urology,Blood in urine; Kidney stones; Urinary problems; Frequent urination,Male
+DR1023,Dr. Ramesh Grewal,Urology,Urinary problems; Erectile dysfunction; Infertility; Testicular pain; Prostate problems; Kidney stones,Male
+DR1024,Dr. Mohit Banerjee,Urology,Prostate problems; Frequent urination; Blood in urine; Painful urination; Incontinence,Female
+DR1025,Dr. Manoj Agarwal,Vascular Surgery,Carotid artery disease; Leg pain; Circulation problems; Vascular trauma; Varicose veins,Male
+DR1026,Dr. Sai Iyer,Vascular Surgery,Leg pain; Circulation problems; Wound healing problems; Varicose veins; Dialysis access,Female
+DR1027,Dr. Kapil Mann,Vascular Surgery,Leg pain; Vascular trauma; Carotid artery disease,Male
+DR1028,Dr. Sita Bindra,Vascular Surgery,Peripheral artery disease; Varicose veins; Aneurysms,Male
+DR1029,Dr. Saanvi Bajwa,Vascular Surgery,Blood clots; Leg pain; Dialysis access; Varicose veins; Vascular trauma; Aneurysms,Female
+DR1030,Dr. Anita Bindra,Vascular Surgery,Dialysis access; Vascular trauma; Carotid artery disease; Blood clots,Female
+DR1031,Dr. Sita Malhotra,Vascular Surgery,Varicose veins; Wound healing problems; Blood clots; Carotid artery disease; Circulation problems; Leg pain,Female
+DR1032,Dr. Zara Arora,Vascular Surgery,Dialysis access; Varicose veins; Circulation problems; Blood clots; Leg pain,Female
+DR1033,Dr. Pavan Gandhi,Vascular Surgery,Leg pain; Blood clots; Wound healing problems; Carotid artery disease; Dialysis access; Aneurysms; Vascular trauma,Female
+DR1034,Dr. Kiara Brar,Vascular Surgery,Peripheral artery disease; Wound healing problems; Leg pain; Vascular trauma; Circulation problems; Aneurysms,Female
+DR1035,Dr. Aryan Singhal,Vascular Surgery,Dialysis access; Aneurysms; Varicose veins; Circulation problems; Amputation,Female
+DR1036,Dr. Kabir Arora,Vascular Surgery,Amputation; Dialysis access; Vascular trauma; Circulation problems; Peripheral artery disease; Varicose veins; Aneurysms,Male
+DR1037,Dr. Mukesh Reddy,Vascular Surgery,Leg pain; Dialysis access; Aneurysms; Vascular trauma,Female
+DR1038,Dr. Suresh Sidhu,Vascular Surgery,Aneurysms; Leg pain; Dialysis access; Peripheral artery disease; Vascular trauma; Blood clots; Amputation,Male
+DR1039,Dr. Pari Malhotra,Vascular Surgery,Varicose veins; Amputation; Peripheral artery disease,Female
+DR1040,Dr. Rita Saha,Vascular Surgery,Blood clots; Leg pain; Carotid artery disease; Wound healing problems; Vascular trauma; Varicose veins; Amputation,Female
+DR1041,Dr. Sunil Mitra,Vascular Surgery,Amputation; Aneurysms; Varicose veins; Blood clots; Vascular trauma; Circulation problems,Female
+DR1042,Dr. Rita Kurup,Vascular Surgery,Varicose veins; Blood clots; Amputation,Female
+DR1043,Dr. Ravi Patel,Vascular Surgery,Leg pain; Peripheral artery disease; Blood clots; Circulation problems; Wound healing problems,Male
+DR1044,Dr. Aadhya Mehta,Vascular Surgery,Peripheral artery disease; Leg pain; Amputation; Vascular trauma; Blood clots; Wound healing problems,Male
+DR1045,Dr. Ravi Kapoor,Vascular Surgery,Circulation problems; Wound healing problems; Varicose veins; Carotid artery disease; Aneurysms; Vascular trauma; Leg pain,Female
+DR1046,Dr. Inaya Roy,Vascular Surgery,Peripheral artery disease; Leg pain; Carotid artery disease; Vascular trauma; Aneurysms; Blood clots; Dialysis access,Male
+DR1047,Dr. Avni Dutta,Vascular Surgery,Amputation; Circulation problems; Blood clots; Carotid artery disease; Leg pain; Vascular trauma; Wound healing problems,Male
+DR1048,Dr. Aadya Kaur,Vascular Surgery,Peripheral artery disease; Amputation; Vascular trauma,Female
+DR1049,Dr. Vinod Saha,Vascular Surgery,Wound healing problems; Peripheral artery disease; Carotid artery disease; Dialysis access,Male
+DR1050,Dr. Rajesh Arora,Vascular Surgery,Carotid artery disease; Blood clots; Peripheral artery disease; Circulation problems; Vascular trauma; Aneurysms; Amputation,Female
+DR1051,Dr. Mamta Varma,Vascular Surgery,Blood clots; Vascular trauma; Dialysis access; Wound healing problems; Varicose veins,Female
+DR1052,Dr. Sunita Dhillon,Vascular Surgery,Peripheral artery disease; Blood clots; Dialysis access; Wound healing problems; Carotid artery disease; Leg pain,Male
+DR1053,Dr. Sunil Krishna,Vascular Surgery,Peripheral artery disease; Circulation problems; Leg pain; Amputation; Varicose veins; Carotid artery disease,Female
+DR1054,Dr. Aadya Agarwal,Vascular Surgery,Varicose veins; Leg pain; Carotid artery disease; Amputation; Blood clots,Female
+DR1055,Dr. Amit Dutta,Vascular Surgery,Amputation; Vascular trauma; Varicose veins; Dialysis access; Blood clots; Circulation problems,Male
+DR1056,Dr. Aditya Kurup,Vascular Surgery,Varicose veins; Aneurysms; Leg pain,Male

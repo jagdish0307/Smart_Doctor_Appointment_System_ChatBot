@@ -1,0 +1,13 @@
+branch_id,branch_name,branch_address,pincode,is_insurance,telephone_number
+BRANCH01,Shri Hospital - Kothrud,"Survey No. 15/2, Kothrud, Near Kothrud Depot",411038,Yes,020-25384567
+BRANCH02,Shri Hospital - Wakad,"Hinjewadi Road, Wakad, Phase 1",411057,Yes,020-27898765
+BRANCH03,Shri Hospital - Baner,"Sus Road, Baner, Near Baner Gaon",411045,No,020-27293456
+BRANCH04,Shri Hospital - Aundh,"Sanewadi, Aundh, Near Aundh IT Park",411007,Yes,020-25888901
+BRANCH05,Shri Hospital - Viman Nagar,"Airport Road, Viman Nagar, Near Phoenix Mall",411014,Yes,020-26605432
+BRANCH06,Shri Hospital - Hadapsar,"Hadapsar Industrial Estate, Near Seasons Mall",411013,No,020-26995678
+BRANCH07,Shri Hospital - Kalyani Nagar,"Kalyani Nagar, Near Aga Khan Palace",411006,Yes,020-26051234
+BRANCH08,Shri Hospital - Pimpri,"Old Mumbai-Pune Highway, Pimpri",411018,No,020-27421890
+BRANCH09,Shri Hospital - Chinchwad,"Chinchwad Station Road, Near Chinchwad Station",411019,Yes,020-27357654
+BRANCH10,Shri Hospital - Warje,"Warje-Malwadi Road, Near Warje Bridge",411058,Yes,020-25420987
+BRANCH11,Shri Hospital - Magarpatta,"Magarpatta City, Hadapsar Road",411028,No,020-26829543
+BRANCH12,Shri Hospital - Vishrantwadi,"Alandi Road, Vishrantwadi, Near Camp Area",411015,Yes,020-26971432
